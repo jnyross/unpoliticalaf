@@ -1,0 +1,3038 @@
+{
+ "note": "Informal pre-audit characterisation of CHANGED sources; produced by source_drift.py --characterise and --check-quotes plus grep of builder/. Not formal audit evidence.",
+ "audited_source_sha": "190fd460b8a8cd6ee8cf1c07db8f6e3924934ba8",
+ "changed_sources": [
+  {
+   "id": "ons-mgrz",
+   "file": "ons/mgrz.csv",
+   "url": "https://www.ons.gov.uk/generator?format=csv&uri=/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/timeseries/mgrz/lms",
+   "retained_bytes": 17710,
+   "fresh_bytes": 17747,
+   "last_modified": null,
+   "retained_at_utc": "2026-11-02T08:58:24Z",
+   "kind": "csv",
+   "old_rows": 951,
+   "new_rows": 953,
+   "keyed_on": "first column",
+   "rows_only_in_retained_count": 0,
+   "rows_only_in_retained_sample": [],
+   "rows_only_in_fresh_count": 2,
+   "rows_only_in_fresh_sample": [
+    "2026 Q3",
+    "2026 AUG"
+   ],
+   "revised_cells_count": 2,
+   "revised_cells_sample": [
+    {
+     "row": "Release date",
+     "column": 1,
+     "old": "20-10-2026",
+     "new": "17-11-2026"
+    },
+    {
+     "row": "Next release",
+     "column": 1,
+     "old": "17 November 2026",
+     "new": "15 December 2026"
+    }
+   ],
+   "builder_grep_basename": [
+    "builder/data.py:2663",
+    "builder/data.py:965",
+    "builder/data_life_extra.py:254"
+   ],
+   "builder_files_naming_source_id": [
+    "builder/data.py",
+    "builder/data_life_extra.py",
+    "builder/pages_history.py",
+    "builder/pages_life.py",
+    "builder/sources.py"
+   ]
+  },
+  {
+   "id": "ons-lf24",
+   "file": "ons/lf24.csv",
+   "url": "https://www.ons.gov.uk/generator?format=csv&uri=/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/timeseries/lf24/lms",
+   "retained_bytes": 16745,
+   "fresh_bytes": 16780,
+   "last_modified": null,
+   "retained_at_utc": "2026-11-02T08:58:24Z",
+   "kind": "csv",
+   "old_rows": 951,
+   "new_rows": 953,
+   "keyed_on": "first column",
+   "rows_only_in_retained_count": 0,
+   "rows_only_in_retained_sample": [],
+   "rows_only_in_fresh_count": 2,
+   "rows_only_in_fresh_sample": [
+    "2026 Q3",
+    "2026 AUG"
+   ],
+   "revised_cells_count": 2,
+   "revised_cells_sample": [
+    {
+     "row": "Release date",
+     "column": 1,
+     "old": "20-10-2026",
+     "new": "17-11-2026"
+    },
+    {
+     "row": "Next release",
+     "column": 1,
+     "old": "17 November 2026",
+     "new": "15 December 2026"
+    }
+   ],
+   "builder_grep_basename": [
+    "builder/data.py:2660",
+    "builder/data.py:962"
+   ],
+   "builder_files_naming_source_id": [
+    "builder/data.py",
+    "builder/pages_history.py",
+    "builder/pages_life.py",
+    "builder/sources.py"
+   ]
+  },
+  {
+   "id": "ons-mgsv",
+   "file": "ons/mgsv.csv",
+   "url": "https://www.ons.gov.uk/generator?format=csv&uri=/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/timeseries/mgsv/lms",
+   "retained_bytes": 16748,
+   "fresh_bytes": 16783,
+   "last_modified": null,
+   "retained_at_utc": "2026-11-02T08:58:24Z",
+   "kind": "csv",
+   "old_rows": 951,
+   "new_rows": 953,
+   "keyed_on": "first column",
+   "rows_only_in_retained_count": 0,
+   "rows_only_in_retained_sample": [],
+   "rows_only_in_fresh_count": 2,
+   "rows_only_in_fresh_sample": [
+    "2026 Q3",
+    "2026 AUG"
+   ],
+   "revised_cells_count": 2,
+   "revised_cells_sample": [
+    {
+     "row": "Release date",
+     "column": 1,
+     "old": "20-10-2026",
+     "new": "17-11-2026"
+    },
+    {
+     "row": "Next release",
+     "column": 1,
+     "old": "17 November 2026",
+     "new": "15 December 2026"
+    }
+   ],
+   "builder_grep_basename": [
+    "builder/data.py:2661",
+    "builder/data.py:963"
+   ],
+   "builder_files_naming_source_id": [
+    "builder/data.py",
+    "builder/pages_history.py",
+    "builder/pages_life.py",
+    "builder/sources.py"
+   ]
+  },
+  {
+   "id": "ons-lf25",
+   "file": "ons/lf25.csv",
+   "url": "https://www.ons.gov.uk/generator?format=csv&uri=/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/timeseries/lf25/lms",
+   "retained_bytes": 16751,
+   "fresh_bytes": 16786,
+   "last_modified": null,
+   "retained_at_utc": "2026-11-02T08:58:24Z",
+   "kind": "csv",
+   "old_rows": 951,
+   "new_rows": 953,
+   "keyed_on": "first column",
+   "rows_only_in_retained_count": 0,
+   "rows_only_in_retained_sample": [],
+   "rows_only_in_fresh_count": 2,
+   "rows_only_in_fresh_sample": [
+    "2026 Q3",
+    "2026 AUG"
+   ],
+   "revised_cells_count": 2,
+   "revised_cells_sample": [
+    {
+     "row": "Release date",
+     "column": 1,
+     "old": "20-10-2026",
+     "new": "17-11-2026"
+    },
+    {
+     "row": "Next release",
+     "column": 1,
+     "old": "17 November 2026",
+     "new": "15 December 2026"
+    }
+   ],
+   "builder_grep_basename": [
+    "builder/data.py:2662",
+    "builder/data.py:964"
+   ],
+   "builder_files_naming_source_id": [
+    "builder/data.py",
+    "builder/pages_history.py",
+    "builder/pages_life.py",
+    "builder/sources.py"
+   ]
+  },
+  {
+   "id": "ons-ycbe",
+   "file": "ons/ycbe.csv",
+   "url": "https://www.ons.gov.uk/generator?format=csv&uri=/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/timeseries/ycbe/lms",
+   "retained_bytes": 11132,
+   "fresh_bytes": 11169,
+   "last_modified": null,
+   "retained_at_utc": "2026-11-02T08:58:24Z",
+   "kind": "csv",
+   "old_rows": 599,
+   "new_rows": 601,
+   "keyed_on": "first column",
+   "rows_only_in_retained_count": 0,
+   "rows_only_in_retained_sample": [],
+   "rows_only_in_fresh_count": 2,
+   "rows_only_in_fresh_sample": [
+    "2026 Q3",
+    "2026 AUG"
+   ],
+   "revised_cells_count": 2,
+   "revised_cells_sample": [
+    {
+     "row": "Release date",
+     "column": 1,
+     "old": "20-10-2026",
+     "new": "17-11-2026"
+    },
+    {
+     "row": "Next release",
+     "column": 1,
+     "old": "17 November 2026",
+     "new": "15 December 2026"
+    }
+   ],
+   "builder_grep_basename": [
+    "builder/data.py:2664",
+    "builder/data.py:966"
+   ],
+   "builder_files_naming_source_id": [
+    "builder/data.py",
+    "builder/pages_history.py",
+    "builder/pages_life.py",
+    "builder/sources.py"
+   ]
+  },
+  {
+   "id": "ons-l522",
+   "file": "ons/l522.csv",
+   "url": "https://www.ons.gov.uk/generator?format=csv&uri=/economy/inflationandpriceindices/timeseries/l522/mm23",
+   "retained_bytes": 11944,
+   "fresh_bytes": 11963,
+   "last_modified": null,
+   "retained_at_utc": "2026-11-07T03:11:48Z",
+   "kind": "csv",
+   "old_rows": 666,
+   "new_rows": 667,
+   "keyed_on": "first column",
+   "rows_only_in_retained_count": 0,
+   "rows_only_in_retained_sample": [],
+   "rows_only_in_fresh_count": 1,
+   "rows_only_in_fresh_sample": [
+    "2026 OCT"
+   ],
+   "revised_cells_count": 2,
+   "revised_cells_sample": [
+    {
+     "row": "Release date",
+     "column": 1,
+     "old": "21-10-2026",
+     "new": "18-11-2026"
+    },
+    {
+     "row": "Next release",
+     "column": 1,
+     "old": "18 November 2026",
+     "new": "16 December 2026"
+    }
+   ],
+   "builder_grep_basename": [
+    "builder/data.py:1159",
+    "builder/data.py:1355",
+    "builder/data.py:1559",
+    "builder/data_age_pay.py:76",
+    "builder/data_generations.py:21",
+    "builder/data_life_extra.py:40",
+    "builder/data_life_extra.py:699",
+    "builder/data_tax_comparison.py:136"
+   ],
+   "builder_files_naming_source_id": [
+    "builder/data.py",
+    "builder/data_age_pay.py",
+    "builder/data_generations.py",
+    "builder/data_life_extra.py",
+    "builder/data_tax_comparison.py",
+    "builder/pages_age_pay.py",
+    "builder/pages_history.py",
+    "builder/pages_life.py",
+    "builder/pages_tax_comparison.py",
+    "builder/sources.py"
+   ]
+  },
+  {
+   "id": "ons-a3wx",
+   "file": "ons/a3wx.csv",
+   "url": "https://www.ons.gov.uk/generator?format=csv&uri=/employmentandlabourmarket/peopleinwork/earningsandworkinghours/timeseries/a3wx/lms",
+   "retained_bytes": 7702,
+   "fresh_bytes": 7735,
+   "last_modified": null,
+   "retained_at_utc": "2026-11-02T08:58:34Z",
+   "kind": "csv",
+   "old_rows": 460,
+   "new_rows": 462,
+   "keyed_on": "first column",
+   "rows_only_in_retained_count": 0,
+   "rows_only_in_retained_sample": [],
+   "rows_only_in_fresh_count": 2,
+   "rows_only_in_fresh_sample": [
+    "2026 Q3",
+    "2026 SEP"
+   ],
+   "revised_cells_count": 2,
+   "revised_cells_sample": [
+    {
+     "row": "Release date",
+     "column": 1,
+     "old": "20-10-2026",
+     "new": "17-11-2026"
+    },
+    {
+     "row": "Next release",
+     "column": 1,
+     "old": "17 November 2026",
+     "new": "15 December 2026"
+    }
+   ],
+   "builder_grep_basename": [],
+   "builder_files_naming_source_id": []
+  },
+  {
+   "id": "nomis-ashe-resident",
+   "file": "nomis/ashe-resident-uk-median-weekly.csv",
+   "url": "https://www.nomisweb.co.uk/api/v01/dataset/NM_30_1.data.csv?geography=2092957697&date=latestMINUS28-latest&sex=1,2,3,4,5,6,7,8,9&item=2&pay=1&measures=20100&select=date_name,geography_name,sex,sex_name,item_name,pay_name,measures_name,obs_value,obs_status,obs_status_name",
+   "retained_bytes": 23816,
+   "fresh_bytes": 24803,
+   "last_modified": null,
+   "retained_at_utc": "2026-11-02T08:58:36Z",
+   "kind": "csv",
+   "old_rows": 217,
+   "new_rows": 226,
+   "keyed_on": "all columns except observation value and status",
+   "rows_only_in_retained_count": 0,
+   "rows_only_in_retained_sample": [],
+   "rows_only_in_fresh_count": 9,
+   "rows_only_in_fresh_sample": [
+    "2026 | United Kingdom | 1 | Male Full Time Workers | Median | Weekly pay - gross | Value",
+    "2026 | United Kingdom | 2 | Male Part Time Workers | Median | Weekly pay - gross | Value",
+    "2026 | United Kingdom | 3 | Female Full Time Workers | Median | Weekly pay - gross | Value",
+    "2026 | United Kingdom | 4 | Female Part Time Workers | Median | Weekly pay - gross | Value",
+    "2026 | United Kingdom | 5 | Male | Median | Weekly pay - gross | Value",
+    "2026 | United Kingdom | 6 | Female | Median | Weekly pay - gross | Value",
+    "2026 | United Kingdom | 7 | Total | Median | Weekly pay - gross | Value",
+    "2026 | United Kingdom | 8 | Full Time Workers | Median | Weekly pay - gross | Value",
+    "2026 | United Kingdom | 9 | Part Time Workers | Median | Weekly pay - gross | Value"
+   ],
+   "revised_cells_count": 8,
+   "revised_cells_sample": [
+    {
+     "row": "2025 | United Kingdom | 1 | Male Full Time Workers | Median | Weekly pay - gross | Value",
+     "column": "OBS_VALUE",
+     "old": "814.6",
+     "new": "817.0"
+    },
+    {
+     "row": "2025 | United Kingdom | 2 | Male Part Time Workers | Median | Weekly pay - gross | Value",
+     "column": "OBS_VALUE",
+     "old": "255.8",
+     "new": "256.4"
+    },
+    {
+     "row": "2025 | United Kingdom | 3 | Female Full Time Workers | Median | Weekly pay - gross | Value",
+     "column": "OBS_VALUE",
+     "old": "709.8",
+     "new": "709.7"
+    },
+    {
+     "row": "2025 | United Kingdom | 4 | Female Part Time Workers | Median | Weekly pay - gross | Value",
+     "column": "OBS_VALUE",
+     "old": "288.5",
+     "new": "288.0"
+    },
+    {
+     "row": "2025 | United Kingdom | 5 | Male | Median | Weekly pay - gross | Value",
+     "column": "OBS_VALUE",
+     "old": "740.6",
+     "new": "740.5"
+    }
+   ],
+   "builder_grep_basename": [
+    "builder/data.py:1158",
+    "builder/data.py:1201"
+   ],
+   "builder_files_naming_source_id": [
+    "builder/data.py",
+    "builder/pages_history.py",
+    "builder/pages_life.py",
+    "builder/sources.py"
+   ]
+  },
+  {
+   "id": "nomis-ashe-sex-codes",
+   "file": "nomis/ashe-sex-codes.json",
+   "url": "https://www.nomisweb.co.uk/api/v01/dataset/NM_30_1/sex.def.sdmx.json",
+   "retained_bytes": 2861,
+   "fresh_bytes": 2861,
+   "last_modified": null,
+   "retained_at_utc": "2026-11-02T08:58:36Z",
+   "kind": "json",
+   "old_leaves": 92,
+   "new_leaves": 92,
+   "paths_only_in_retained": 0,
+   "paths_only_in_fresh": 0,
+   "revised_values_count": 1,
+   "revised_values_sample": [
+    {
+     "path": "/structure/header/prepared",
+     "old": "2026-11-02T08:58:36Z",
+     "new": "2026-12-06T17:53:36Z"
+    }
+   ],
+   "builder_grep_basename": [],
+   "builder_files_naming_source_id": []
+  },
+  {
+   "id": "ehs-tenure-page",
+   "file": "ehs/tenure-page.html",
+   "url": "https://www.gov.uk/government/statistical-data-sets/tenure-trends-and-cross-tenure-analysis",
+   "retained_bytes": 110460,
+   "fresh_bytes": 111086,
+   "last_modified": null,
+   "retained_at_utc": "2026-11-02T08:58:37Z",
+   "kind": "html",
+   "data_links_retained": 15,
+   "data_links_fresh": 15,
+   "data_links_removed": [],
+   "data_links_added": [],
+   "data_link_set_changed": false,
+   "visible_text_changed": true,
+   "text_fragments_removed_count": 0,
+   "text_fragments_added_count": 2,
+   "text_fragments_removed_sample": [],
+   "text_fragments_added_sample": [
+    "9 July 2026 \u2014",
+    "See all updates"
+   ]
+  },
+  {
+   "id": "ott-uk-residents-page",
+   "file": "ott/uk-residents-page.html",
+   "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/leisureandtourism/datasets/ukresidentsvisitsabroad",
+   "retained_bytes": 76811,
+   "fresh_bytes": 76811,
+   "last_modified": null,
+   "retained_at_utc": "2026-11-02T08:58:38Z",
+   "kind": "html",
+   "data_links_retained": 20,
+   "data_links_fresh": 20,
+   "data_links_removed": [],
+   "data_links_added": [],
+   "data_link_set_changed": false,
+   "visible_text_changed": false,
+   "text_fragments_removed_count": 0,
+   "text_fragments_added_count": 0,
+   "text_fragments_removed_sample": [],
+   "text_fragments_added_sample": []
+  },
+  {
+   "id": "dfe-spc-page",
+   "file": "dfe/spc-page.html",
+   "url": "https://explore-education-statistics.service.gov.uk/find-statistics/school-pupils-and-their-characteristics",
+   "retained_bytes": 168704,
+   "fresh_bytes": 494956,
+   "last_modified": null,
+   "retained_at_utc": "2026-11-02T08:58:39Z",
+   "kind": "html",
+   "data_links_retained": 1,
+   "data_links_fresh": 1,
+   "data_links_removed": [],
+   "data_links_added": [],
+   "data_link_set_changed": false,
+   "visible_text_changed": true,
+   "text_fragments_removed_count": 1,
+   "text_fragments_added_count": 948,
+   "text_fragments_removed_sample": [
+    "20261016.10"
+   ],
+   "text_fragments_added_sample": [
+    "Export options",
+    "for headlines",
+    "Count of pupils of all ages",
+    "8,920,227",
+    "All schools in England - decrease of 112,200 from 2024/25"
+   ]
+  },
+  {
+   "id": "ons-ycbh",
+   "file": "ons/ycbh.csv",
+   "url": "https://www.ons.gov.uk/generator?format=csv&uri=/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/timeseries/ycbh/lms",
+   "retained_bytes": 10541,
+   "fresh_bytes": 10576,
+   "last_modified": null,
+   "retained_at_utc": "2026-11-02T08:58:39Z",
+   "kind": "csv",
+   "old_rows": 599,
+   "new_rows": 601,
+   "keyed_on": "first column",
+   "rows_only_in_retained_count": 0,
+   "rows_only_in_retained_sample": [],
+   "rows_only_in_fresh_count": 2,
+   "rows_only_in_fresh_sample": [
+    "2026 Q3",
+    "2026 AUG"
+   ],
+   "revised_cells_count": 2,
+   "revised_cells_sample": [
+    {
+     "row": "Release date",
+     "column": 1,
+     "old": "20-10-2026",
+     "new": "17-11-2026"
+    },
+    {
+     "row": "Next release",
+     "column": 1,
+     "old": "17 November 2026",
+     "new": "15 December 2026"
+    }
+   ],
+   "builder_grep_basename": [
+    "builder/data.py:2665",
+    "builder/data.py:967"
+   ],
+   "builder_files_naming_source_id": [
+    "builder/data.py",
+    "builder/pages_history.py",
+    "builder/pages_life.py",
+    "builder/sources.py"
+   ]
+  },
+  {
+   "id": "gov-income-tax-rates",
+   "file": "gov/income-tax-rates.html",
+   "url": "https://www.gov.uk/income-tax-rates",
+   "retained_bytes": 87997,
+   "fresh_bytes": 87985,
+   "last_modified": null,
+   "retained_at_utc": "2026-11-02T08:59:06Z",
+   "kind": "html",
+   "data_links_retained": 0,
+   "data_links_fresh": 0,
+   "data_links_removed": [],
+   "data_links_added": [],
+   "data_link_set_changed": false,
+   "visible_text_changed": false,
+   "text_fragments_removed_count": 0,
+   "text_fragments_added_count": 0,
+   "text_fragments_removed_sample": [],
+   "text_fragments_added_sample": []
+  },
+  {
+   "id": "gov-income-tax-rates-previous",
+   "file": "gov/income-tax-rates-previous.html",
+   "url": "https://www.gov.uk/income-tax-rates/previous-tax-years",
+   "retained_bytes": 72165,
+   "fresh_bytes": 72153,
+   "last_modified": null,
+   "retained_at_utc": "2026-11-02T08:59:06Z",
+   "kind": "html",
+   "data_links_retained": 0,
+   "data_links_fresh": 0,
+   "data_links_removed": [],
+   "data_links_added": [],
+   "data_link_set_changed": false,
+   "visible_text_changed": false,
+   "text_fragments_removed_count": 0,
+   "text_fragments_added_count": 0,
+   "text_fragments_removed_sample": [],
+   "text_fragments_added_sample": []
+  },
+  {
+   "id": "gov-ni-rates",
+   "file": "gov/national-insurance-rates.html",
+   "url": "https://www.gov.uk/national-insurance-rates-letters",
+   "retained_bytes": 111965,
+   "fresh_bytes": 111953,
+   "last_modified": null,
+   "retained_at_utc": "2026-11-02T08:59:06Z",
+   "kind": "html",
+   "data_links_retained": 0,
+   "data_links_fresh": 0,
+   "data_links_removed": [],
+   "data_links_added": [],
+   "data_link_set_changed": false,
+   "visible_text_changed": false,
+   "text_fragments_removed_count": 0,
+   "text_fragments_added_count": 0,
+   "text_fragments_removed_sample": [],
+   "text_fragments_added_sample": []
+  },
+  {
+   "id": "gov-self-employed-ni",
+   "file": "gov/self-employed-national-insurance-rates.html",
+   "url": "https://www.gov.uk/self-employed-national-insurance-rates",
+   "retained_bytes": 73884,
+   "fresh_bytes": 73888,
+   "last_modified": null,
+   "retained_at_utc": "2026-11-04T13:30:04Z",
+   "kind": "html",
+   "data_links_retained": 0,
+   "data_links_fresh": 0,
+   "data_links_removed": [],
+   "data_links_added": [],
+   "data_link_set_changed": false,
+   "visible_text_changed": false,
+   "text_fragments_removed_count": 0,
+   "text_fragments_added_count": 0,
+   "text_fragments_removed_sample": [],
+   "text_fragments_added_sample": []
+  },
+  {
+   "id": "dfe-spc-2015-page",
+   "file": "dfe/spc-2015-page.html",
+   "url": "https://www.gov.uk/government/statistics/schools-pupils-and-their-characteristics-january-2015",
+   "retained_bytes": 85204,
+   "fresh_bytes": 85829,
+   "last_modified": null,
+   "retained_at_utc": "2026-11-02T08:59:06Z",
+   "kind": "html",
+   "data_links_retained": 8,
+   "data_links_fresh": 8,
+   "data_links_removed": [],
+   "data_links_added": [],
+   "data_link_set_changed": false,
+   "visible_text_changed": true,
+   "text_fragments_removed_count": 0,
+   "text_fragments_added_count": 2,
+   "text_fragments_removed_sample": [],
+   "text_fragments_added_sample": [
+    "16 July 2015 \u2014",
+    "See all updates"
+   ]
+  },
+  {
+   "id": "ons-ukpop",
+   "file": "ons/ukpop.csv",
+   "url": "https://www.ons.gov.uk/generator?format=csv&uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/timeseries/ukpop/pop",
+   "retained_bytes": 1781,
+   "fresh_bytes": 1799,
+   "last_modified": null,
+   "retained_at_utc": "2026-11-02T09:55:36Z",
+   "kind": "csv",
+   "old_rows": 63,
+   "new_rows": 64,
+   "keyed_on": "first column",
+   "rows_only_in_retained_count": 0,
+   "rows_only_in_retained_sample": [],
+   "rows_only_in_fresh_count": 1,
+   "rows_only_in_fresh_sample": [
+    "2026"
+   ],
+   "revised_cells_count": 1,
+   "revised_cells_sample": [
+    {
+     "row": "Release date",
+     "column": 1,
+     "old": "01-10-2026",
+     "new": "26-11-2026"
+    }
+   ],
+   "builder_grep_basename": [
+    "builder/data.py:2154"
+   ],
+   "builder_files_naming_source_id": [
+    "builder/data.py",
+    "builder/pages_history.py",
+    "builder/pages_life.py",
+    "builder/pages_money.py",
+    "builder/pages_welfare.py",
+    "builder/sources.py"
+   ]
+  },
+  {
+   "id": "ons-gbpop",
+   "file": "ons/gbpop.csv",
+   "url": "https://www.ons.gov.uk/generator?format=csv&uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/timeseries/gbpop/pop",
+   "retained_bytes": 1780,
+   "fresh_bytes": 1780,
+   "last_modified": null,
+   "retained_at_utc": "2026-11-02T09:55:39Z",
+   "kind": "csv",
+   "old_rows": 63,
+   "new_rows": 63,
+   "keyed_on": "first column",
+   "rows_only_in_retained_count": 0,
+   "rows_only_in_retained_sample": [],
+   "rows_only_in_fresh_count": 0,
+   "rows_only_in_fresh_sample": [],
+   "revised_cells_count": 1,
+   "revised_cells_sample": [
+    {
+     "row": "Release date",
+     "column": 1,
+     "old": "01-10-2026",
+     "new": "26-11-2026"
+    }
+   ],
+   "builder_grep_basename": [
+    "builder/data.py:2155"
+   ],
+   "builder_files_naming_source_id": [
+    "builder/data.py",
+    "builder/pages_life.py",
+    "builder/sources.py"
+   ]
+  },
+  {
+   "id": "nomis-ashe-places",
+   "file": "nomis/ashe-resident-nations-regions-ft-median-weekly.csv",
+   "url": "https://www.nomisweb.co.uk/api/v01/dataset/NM_30_1.data.csv?geography=2092957697,TYPE499,TYPE480&date=latestMINUS28-latest&sex=8&item=2&pay=1&measures=20100,20701&select=date_name,geography_name,geography_code,geography_type,sex_name,item_name,pay_name,measures_name,obs_value,obs_status,obs_status_name",
+   "retained_bytes": 123468,
+   "fresh_bytes": 128606,
+   "last_modified": null,
+   "retained_at_utc": "2026-11-02T10:26:31Z",
+   "kind": "csv",
+   "old_rows": 961,
+   "new_rows": 1001,
+   "keyed_on": "all columns except observation value and status",
+   "rows_only_in_retained_count": 0,
+   "rows_only_in_retained_sample": [],
+   "rows_only_in_fresh_count": 38,
+   "rows_only_in_fresh_sample": [
+    "2026 | United Kingdom | K02000001 | countries | Full Time Workers | Median | Weekly pay - gross | Value",
+    "2026 | United Kingdom | K02000001 | countries | Full Time Workers | Median | Weekly pay - gross | Confidence",
+    "2026 | Great Britain | K03000001 | countries | Full Time Workers | Median | Weekly pay - gross | Value",
+    "2026 | Great Britain | K03000001 | countries | Full Time Workers | Median | Weekly pay - gross | Confidence",
+    "2026 | England | E92000001 | countries | Full Time Workers | Median | Weekly pay - gross | Value",
+    "2026 | Wales | W92000004 | regions | Full Time Workers | Median | Weekly pay - gross | Confidence",
+    "2026 | Scotland | S92000003 | regions | Full Time Workers | Median | Weekly pay - gross | Value",
+    "2026 | Scotland | S92000003 | regions | Full Time Workers | Median | Weekly pay - gross | Confidence",
+    "2026 | Northern Ireland | N92000002 | regions | Full Time Workers | Median | Weekly pay - gross | Value",
+    "2026 | Northern Ireland | N92000002 | regions | Full Time Workers | Median | Weekly pay - gross | Confidence"
+   ],
+   "revised_cells_count": 21,
+   "revised_cells_sample": [
+    {
+     "row": "2025 | Great Britain | K03000001 | countries | Full Time Workers | Median | Weekly pay - gross | Value",
+     "column": "OBS_VALUE",
+     "old": "766.6",
+     "new": "768.6"
+    },
+    {
+     "row": "2025 | Great Britain | K03000001 | countries | Full Time Workers | Median | Weekly pay - gross | Confidence",
+     "column": "OBS_VALUE",
+     "old": "0.1",
+     "new": "0.2"
+    },
+    {
+     "row": "2025 | England | E92000001 | countries | Full Time Workers | Median | Weekly pay - gross | Value",
+     "column": "OBS_VALUE",
+     "old": "769.5",
+     "new": "771.4"
+    },
+    {
+     "row": "2025 | England | E92000001 | countries | Full Time Workers | Median | Weekly pay - gross | Confidence",
+     "column": "OBS_VALUE",
+     "old": "0.2",
+     "new": "0.3"
+    },
+    {
+     "row": "2025 | Wales | W92000004 | countries | Full Time Workers | Median | Weekly pay - gross | Value",
+     "column": "OBS_VALUE",
+     "old": "719.3",
+     "new": "720.4"
+    }
+   ],
+   "builder_grep_basename": [
+    "builder/data.py:1354",
+    "builder/data.py:1377",
+    "builder/uncertainty.py:220",
+    "builder/uncertainty.py:236"
+   ],
+   "builder_files_naming_source_id": [
+    "builder/data.py",
+    "builder/pages_life.py",
+    "builder/pages_ranges.py",
+    "builder/sources.py",
+    "builder/uncertainty.py"
+   ]
+  },
+  {
+   "id": "ons-ybud",
+   "file": "ons/ybud.csv",
+   "url": "https://www.ons.gov.uk/generator?format=csv&uri=/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/timeseries/ybud/lms",
+   "retained_bytes": 10425,
+   "fresh_bytes": 10460,
+   "last_modified": null,
+   "retained_at_utc": "2026-11-02T10:28:29Z",
+   "kind": "csv",
+   "old_rows": 591,
+   "new_rows": 593,
+   "keyed_on": "first column",
+   "rows_only_in_retained_count": 0,
+   "rows_only_in_retained_sample": [],
+   "rows_only_in_fresh_count": 2,
+   "rows_only_in_fresh_sample": [
+    "2026 Q3",
+    "2026 AUG"
+   ],
+   "revised_cells_count": 2,
+   "revised_cells_sample": [
+    {
+     "row": "Release date",
+     "column": 1,
+     "old": "20-10-2026",
+     "new": "17-11-2026"
+    },
+    {
+     "row": "Next release",
+     "column": 1,
+     "old": "17 November 2026",
+     "new": "15 December 2026"
+    }
+   ],
+   "builder_grep_basename": [],
+   "builder_files_naming_source_id": [
+    "builder/pages_generations.py",
+    "builder/pages_history.py",
+    "builder/pages_life.py",
+    "builder/sources.py"
+   ]
+  },
+  {
+   "id": "ons-ybug",
+   "file": "ons/ybug.csv",
+   "url": "https://www.ons.gov.uk/generator?format=csv&uri=/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/timeseries/ybug/lms",
+   "retained_bytes": 10425,
+   "fresh_bytes": 10460,
+   "last_modified": null,
+   "retained_at_utc": "2026-11-02T10:28:32Z",
+   "kind": "csv",
+   "old_rows": 591,
+   "new_rows": 593,
+   "keyed_on": "first column",
+   "rows_only_in_retained_count": 0,
+   "rows_only_in_retained_sample": [],
+   "rows_only_in_fresh_count": 2,
+   "rows_only_in_fresh_sample": [
+    "2026 Q3",
+    "2026 AUG"
+   ],
+   "revised_cells_count": 2,
+   "revised_cells_sample": [
+    {
+     "row": "Release date",
+     "column": 1,
+     "old": "20-10-2026",
+     "new": "17-11-2026"
+    },
+    {
+     "row": "Next release",
+     "column": 1,
+     "old": "17 November 2026",
+     "new": "15 December 2026"
+    }
+   ],
+   "builder_grep_basename": [],
+   "builder_files_naming_source_id": [
+    "builder/pages_age_pay.py",
+    "builder/pages_generations.py",
+    "builder/pages_history.py",
+    "builder/pages_life.py",
+    "builder/sources.py"
+   ]
+  },
+  {
+   "id": "ons-ybuj",
+   "file": "ons/ybuj.csv",
+   "url": "https://www.ons.gov.uk/generator?format=csv&uri=/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/timeseries/ybuj/lms",
+   "retained_bytes": 10425,
+   "fresh_bytes": 10460,
+   "last_modified": null,
+   "retained_at_utc": "2026-11-02T10:28:35Z",
+   "kind": "csv",
+   "old_rows": 591,
+   "new_rows": 593,
+   "keyed_on": "first column",
+   "rows_only_in_retained_count": 0,
+   "rows_only_in_retained_sample": [],
+   "rows_only_in_fresh_count": 2,
+   "rows_only_in_fresh_sample": [
+    "2026 Q3",
+    "2026 AUG"
+   ],
+   "revised_cells_count": 2,
+   "revised_cells_sample": [
+    {
+     "row": "Release date",
+     "column": 1,
+     "old": "20-10-2026",
+     "new": "17-11-2026"
+    },
+    {
+     "row": "Next release",
+     "column": 1,
+     "old": "17 November 2026",
+     "new": "15 December 2026"
+    }
+   ],
+   "builder_grep_basename": [],
+   "builder_files_naming_source_id": [
+    "builder/pages_generations.py",
+    "builder/pages_history.py",
+    "builder/pages_life.py",
+    "builder/sources.py"
+   ]
+  },
+  {
+   "id": "ons-lf2u",
+   "file": "ons/lf2u.csv",
+   "url": "https://www.ons.gov.uk/generator?format=csv&uri=/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/timeseries/lf2u/lms",
+   "retained_bytes": 10425,
+   "fresh_bytes": 10460,
+   "last_modified": null,
+   "retained_at_utc": "2026-11-02T10:28:39Z",
+   "kind": "csv",
+   "old_rows": 591,
+   "new_rows": 593,
+   "keyed_on": "first column",
+   "rows_only_in_retained_count": 0,
+   "rows_only_in_retained_sample": [],
+   "rows_only_in_fresh_count": 2,
+   "rows_only_in_fresh_sample": [
+    "2026 Q3",
+    "2026 AUG"
+   ],
+   "revised_cells_count": 2,
+   "revised_cells_sample": [
+    {
+     "row": "Release date",
+     "column": 1,
+     "old": "20-10-2026",
+     "new": "17-11-2026"
+    },
+    {
+     "row": "Next release",
+     "column": 1,
+     "old": "17 November 2026",
+     "new": "15 December 2026"
+    }
+   ],
+   "builder_grep_basename": [],
+   "builder_files_naming_source_id": [
+    "builder/pages_history.py",
+    "builder/pages_life.py",
+    "builder/sources.py"
+   ]
+  },
+  {
+   "id": "ons-lfk6",
+   "file": "ons/lfk6.csv",
+   "url": "https://www.ons.gov.uk/generator?format=csv&uri=/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/timeseries/lfk6/lms",
+   "retained_bytes": 10035,
+   "fresh_bytes": 10070,
+   "last_modified": null,
+   "retained_at_utc": "2026-11-02T10:28:42Z",
+   "kind": "csv",
+   "old_rows": 591,
+   "new_rows": 593,
+   "keyed_on": "first column",
+   "rows_only_in_retained_count": 0,
+   "rows_only_in_retained_sample": [],
+   "rows_only_in_fresh_count": 2,
+   "rows_only_in_fresh_sample": [
+    "2026 Q3",
+    "2026 AUG"
+   ],
+   "revised_cells_count": 2,
+   "revised_cells_sample": [
+    {
+     "row": "Release date",
+     "column": 1,
+     "old": "20-10-2026",
+     "new": "17-11-2026"
+    },
+    {
+     "row": "Next release",
+     "column": 1,
+     "old": "17 November 2026",
+     "new": "15 December 2026"
+    }
+   ],
+   "builder_grep_basename": [],
+   "builder_files_naming_source_id": [
+    "builder/pages_history.py",
+    "builder/pages_life.py",
+    "builder/sources.py"
+   ]
+  },
+  {
+   "id": "nomis-aps-measure-codes",
+   "file": "nomis/aps-measure-codes.json",
+   "url": "https://www.nomisweb.co.uk/api/v01/dataset/NM_17_5/measures.def.sdmx.json",
+   "retained_bytes": 2051,
+   "fresh_bytes": 2051,
+   "last_modified": null,
+   "retained_at_utc": "2026-11-02T11:12:18Z",
+   "kind": "json",
+   "old_leaves": 60,
+   "new_leaves": 60,
+   "paths_only_in_retained": 0,
+   "paths_only_in_fresh": 0,
+   "revised_values_count": 1,
+   "revised_values_sample": [
+    {
+     "path": "/structure/header/prepared",
+     "old": "2026-11-02T11:12:18Z",
+     "new": "2026-12-06T17:53:41Z"
+    }
+   ],
+   "builder_grep_basename": [],
+   "builder_files_naming_source_id": [
+    "builder/sources.py"
+   ]
+  },
+  {
+   "id": "nomis-ashe-resident-cv",
+   "file": "nomis/ashe-resident-uk-median-weekly-cv.csv",
+   "url": "https://www.nomisweb.co.uk/api/v01/dataset/NM_30_1.data.csv?geography=2092957697&date=latestMINUS28-latest&sex=1,2,3,4,5,6,7,8,9&item=2&pay=1&measures=20100,20701&select=date_name,geography_name,sex,sex_name,item_name,pay_name,measures_name,obs_value,obs_status,obs_status_name",
+   "retained_bytes": 48152,
+   "fresh_bytes": 50153,
+   "last_modified": null,
+   "retained_at_utc": "2026-11-02T11:12:21Z",
+   "kind": "csv",
+   "old_rows": 433,
+   "new_rows": 451,
+   "keyed_on": "all columns except observation value and status",
+   "rows_only_in_retained_count": 0,
+   "rows_only_in_retained_sample": [],
+   "rows_only_in_fresh_count": 18,
+   "rows_only_in_fresh_sample": [
+    "2026 | United Kingdom | 1 | Male Full Time Workers | Median | Weekly pay - gross | Value",
+    "2026 | United Kingdom | 1 | Male Full Time Workers | Median | Weekly pay - gross | Confidence",
+    "2026 | United Kingdom | 2 | Male Part Time Workers | Median | Weekly pay - gross | Value",
+    "2026 | United Kingdom | 2 | Male Part Time Workers | Median | Weekly pay - gross | Confidence",
+    "2026 | United Kingdom | 3 | Female Full Time Workers | Median | Weekly pay - gross | Value",
+    "2026 | United Kingdom | 7 | Total | Median | Weekly pay - gross | Confidence",
+    "2026 | United Kingdom | 8 | Full Time Workers | Median | Weekly pay - gross | Value",
+    "2026 | United Kingdom | 8 | Full Time Workers | Median | Weekly pay - gross | Confidence",
+    "2026 | United Kingdom | 9 | Part Time Workers | Median | Weekly pay - gross | Value",
+    "2026 | United Kingdom | 9 | Part Time Workers | Median | Weekly pay - gross | Confidence"
+   ],
+   "revised_cells_count": 8,
+   "revised_cells_sample": [
+    {
+     "row": "2025 | United Kingdom | 1 | Male Full Time Workers | Median | Weekly pay - gross | Value",
+     "column": "OBS_VALUE",
+     "old": "814.6",
+     "new": "817.0"
+    },
+    {
+     "row": "2025 | United Kingdom | 2 | Male Part Time Workers | Median | Weekly pay - gross | Value",
+     "column": "OBS_VALUE",
+     "old": "255.8",
+     "new": "256.4"
+    },
+    {
+     "row": "2025 | United Kingdom | 3 | Female Full Time Workers | Median | Weekly pay - gross | Value",
+     "column": "OBS_VALUE",
+     "old": "709.8",
+     "new": "709.7"
+    },
+    {
+     "row": "2025 | United Kingdom | 4 | Female Part Time Workers | Median | Weekly pay - gross | Value",
+     "column": "OBS_VALUE",
+     "old": "288.5",
+     "new": "288.0"
+    },
+    {
+     "row": "2025 | United Kingdom | 5 | Male | Median | Weekly pay - gross | Value",
+     "column": "OBS_VALUE",
+     "old": "740.6",
+     "new": "740.5"
+    }
+   ],
+   "builder_grep_basename": [
+    "builder/uncertainty.py:166",
+    "builder/uncertainty.py:193"
+   ],
+   "builder_files_naming_source_id": [
+    "builder/sources.py",
+    "builder/uncertainty.py"
+   ]
+  },
+  {
+   "id": "nomis-ashe-measure-codes",
+   "file": "nomis/ashe-measure-codes.json",
+   "url": "https://www.nomisweb.co.uk/api/v01/dataset/NM_30_1/measures.def.sdmx.json",
+   "retained_bytes": 1653,
+   "fresh_bytes": 1653,
+   "last_modified": null,
+   "retained_at_utc": "2026-11-02T11:12:25Z",
+   "kind": "json",
+   "old_leaves": 48,
+   "new_leaves": 48,
+   "paths_only_in_retained": 0,
+   "paths_only_in_fresh": 0,
+   "revised_values_count": 1,
+   "revised_values_sample": [
+    {
+     "path": "/structure/header/prepared",
+     "old": "2026-11-02T11:12:25Z",
+     "new": "2026-12-06T17:53:43Z"
+    }
+   ],
+   "builder_grep_basename": [],
+   "builder_files_naming_source_id": [
+    "builder/sources.py"
+   ]
+  },
+  {
+   "id": "ons-lfs-a11-page",
+   "file": "ons/lfs-sampling-variability-a11-page.html",
+   "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/datasets/labourforcesurveysamplingvariabilitya11",
+   "retained_bytes": 42479,
+   "fresh_bytes": 42484,
+   "last_modified": null,
+   "retained_at_utc": "2026-11-02T11:12:32Z",
+   "kind": "html",
+   "data_links_retained": 1,
+   "data_links_fresh": 1,
+   "data_links_removed": [
+    "/file?uri=/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/datasets/labourforcesurveysamplingvariabilitya11/current/a11oct2026.xlsx"
+   ],
+   "data_links_added": [
+    "/file?uri=/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/datasets/labourforcesurveysamplingvariabilitya11/current/a11nov2026.xlsx"
+   ],
+   "data_link_set_changed": true,
+   "visible_text_changed": true,
+   "text_fragments_removed_count": 2,
+   "text_fragments_added_count": 2,
+   "text_fragments_removed_sample": [
+    "20 October 2026",
+    "xlsx (31.8 KB)"
+   ],
+   "text_fragments_added_sample": [
+    "15 December 2026",
+    "xlsx (32.2 KB)"
+   ]
+  },
+  {
+   "id": "nomis-ashe-def",
+   "file": "nomis/ashe-dataset-def.json",
+   "url": "https://www.nomisweb.co.uk/api/v01/dataset/NM_30_1.def.sdmx.json",
+   "retained_bytes": 2798,
+   "fresh_bytes": 2798,
+   "last_modified": null,
+   "retained_at_utc": "2026-11-02T11:14:06Z",
+   "kind": "json",
+   "old_leaves": 79,
+   "new_leaves": 79,
+   "paths_only_in_retained": 0,
+   "paths_only_in_fresh": 0,
+   "revised_values_count": 1,
+   "revised_values_sample": [
+    {
+     "path": "/structure/header/prepared",
+     "old": "2026-11-02T11:14:06Z",
+     "new": "2026-12-06T17:53:45Z"
+    }
+   ],
+   "builder_grep_basename": [],
+   "builder_files_naming_source_id": []
+  },
+  {
+   "id": "nomis-aps-def",
+   "file": "nomis/aps-dataset-def.json",
+   "url": "https://www.nomisweb.co.uk/api/v01/dataset/NM_17_5.def.sdmx.json",
+   "retained_bytes": 3112,
+   "fresh_bytes": 3112,
+   "last_modified": null,
+   "retained_at_utc": "2026-11-02T11:14:09Z",
+   "kind": "json",
+   "old_leaves": 76,
+   "new_leaves": 76,
+   "paths_only_in_retained": 0,
+   "paths_only_in_fresh": 0,
+   "revised_values_count": 1,
+   "revised_values_sample": [
+    {
+     "path": "/structure/header/prepared",
+     "old": "2026-11-02T11:14:09Z",
+     "new": "2026-12-06T17:53:46Z"
+    }
+   ],
+   "builder_grep_basename": [],
+   "builder_files_naming_source_id": []
+  },
+  {
+   "id": "ons-uncertainty-guide",
+   "file": "ons/uncertainty-guide.html",
+   "url": "https://www.ons.gov.uk/methodology/methodologytopicsandstatisticalconcepts/uncertaintyandhowwemeasureit",
+   "retained_bytes": 54776,
+   "fresh_bytes": 54774,
+   "last_modified": null,
+   "retained_at_utc": "2026-11-02T11:14:16Z",
+   "kind": "html",
+   "data_links_retained": 2,
+   "data_links_fresh": 2,
+   "data_links_removed": [],
+   "data_links_added": [],
+   "data_link_set_changed": false,
+   "visible_text_changed": false,
+   "text_fragments_removed_count": 0,
+   "text_fragments_added_count": 0,
+   "text_fragments_removed_sample": [],
+   "text_fragments_added_sample": []
+  },
+  {
+   "id": "explain-ons-psf-2021-03",
+   "file": "explain/ons-psf-march2021.html",
+   "url": "https://www.ons.gov.uk/economy/governmentpublicsectorandtaxes/publicsectorfinance/bulletins/publicsectorfinances/march2021",
+   "retained_bytes": 229574,
+   "fresh_bytes": 229564,
+   "last_modified": null,
+   "retained_at_utc": "2026-11-02T10:17:22Z",
+   "kind": "html",
+   "data_links_retained": 0,
+   "data_links_fresh": 0,
+   "data_links_removed": [],
+   "data_links_added": [],
+   "data_link_set_changed": false,
+   "visible_text_changed": false,
+   "text_fragments_removed_count": 0,
+   "text_fragments_added_count": 0,
+   "text_fragments_removed_sample": [],
+   "text_fragments_added_sample": []
+  },
+  {
+   "id": "explain-ons-2008-recession",
+   "file": "explain/ons-2008-recession.html",
+   "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/the2008recession10yearson/2018-04-30",
+   "retained_bytes": 49194,
+   "fresh_bytes": 49196,
+   "last_modified": null,
+   "retained_at_utc": "2026-11-02T10:17:25Z",
+   "kind": "html",
+   "data_links_retained": 0,
+   "data_links_fresh": 0,
+   "data_links_removed": [],
+   "data_links_added": [],
+   "data_link_set_changed": false,
+   "visible_text_changed": true,
+   "text_fragments_removed_count": 1,
+   "text_fragments_added_count": 1,
+   "text_fragments_removed_sample": [
+    "Released on 20 October 2026"
+   ],
+   "text_fragments_added_sample": [
+    "Released on 17 November 2026"
+   ]
+  },
+  {
+   "id": "explain-ons-ashe-2022",
+   "file": "explain/ons-ashe-2022.html",
+   "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/earningsandworkinghours/bulletins/annualsurveyofhoursandearnings/2022",
+   "retained_bytes": 112125,
+   "fresh_bytes": 112117,
+   "last_modified": null,
+   "retained_at_utc": "2026-11-02T10:18:12Z",
+   "kind": "html",
+   "data_links_retained": 0,
+   "data_links_fresh": 0,
+   "data_links_removed": [],
+   "data_links_added": [],
+   "data_link_set_changed": false,
+   "visible_text_changed": false,
+   "text_fragments_removed_count": 0,
+   "text_fragments_added_count": 0,
+   "text_fragments_removed_sample": [],
+   "text_fragments_added_sample": []
+  },
+  {
+   "id": "explain-ons-lmo-latest",
+   "file": "explain/ons-labour-market-latest.html",
+   "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/latest",
+   "retained_bytes": 71950,
+   "fresh_bytes": 76745,
+   "last_modified": null,
+   "retained_at_utc": "2026-11-02T10:18:15Z",
+   "kind": "html",
+   "data_links_retained": 0,
+   "data_links_fresh": 0,
+   "data_links_removed": [],
+   "data_links_added": [],
+   "data_link_set_changed": false,
+   "visible_text_changed": true,
+   "text_fragments_removed_count": 61,
+   "text_fragments_added_count": 66,
+   "text_fragments_removed_sample": [
+    "/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/october2026",
+    "Labour market overview, UK: October 2026",
+    "20 October 2026",
+    "Main points",
+    "The labour market remains broadly flat in 2026. There has been a slight increase in the employment rate, while the unemployment rate has seen a small fall, in t"
+   ],
+   "text_fragments_added_sample": [
+    "/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/november2026",
+    "Labour market overview, UK: November 2026",
+    "15 December 2026",
+    "Summary",
+    "The latest figures provide a mixed picture overall. The employment rate increased and the unemployment rate fell in the latest quarter, though these movements p"
+   ]
+  },
+  {
+   "id": "explain-ons-travel-2024",
+   "file": "explain/ons-travel-trends-2024.html",
+   "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/leisureandtourism/articles/traveltrends/2024",
+   "retained_bytes": 50141,
+   "fresh_bytes": 50133,
+   "last_modified": null,
+   "retained_at_utc": "2026-11-02T10:18:29Z",
+   "kind": "html",
+   "data_links_retained": 0,
+   "data_links_fresh": 0,
+   "data_links_removed": [],
+   "data_links_added": [],
+   "data_link_set_changed": false,
+   "visible_text_changed": false,
+   "text_fragments_removed_count": 0,
+   "text_fragments_added_count": 0,
+   "text_fragments_removed_sample": [],
+   "text_fragments_added_sample": []
+  },
+  {
+   "id": "explain-hmrc-itl-commentary",
+   "file": "explain/hmrc-itl-commentary.html",
+   "url": "https://www.gov.uk/government/statistics/income-tax-liabilities-statistics-tax-year-2023-to-2024-to-tax-year-2026-to-2027/bulletin-commentary",
+   "retained_bytes": 189775,
+   "fresh_bytes": 189775,
+   "last_modified": null,
+   "retained_at_utc": "2026-11-02T10:24:32Z",
+   "kind": "html",
+   "data_links_retained": 6,
+   "data_links_fresh": 6,
+   "data_links_removed": [],
+   "data_links_added": [],
+   "data_link_set_changed": false,
+   "visible_text_changed": false,
+   "text_fragments_removed_count": 0,
+   "text_fragments_added_count": 0,
+   "text_fragments_removed_sample": [],
+   "text_fragments_added_sample": []
+  },
+  {
+   "id": "explain-ons-etb-latest",
+   "file": "explain/ons-etb-latest.html",
+   "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/bulletins/theeffectsoftaxesandbenefitsonhouseholdincome/latest",
+   "retained_bytes": 96972,
+   "fresh_bytes": 70809,
+   "last_modified": null,
+   "retained_at_utc": "2026-11-02T10:24:42Z",
+   "kind": "html",
+   "data_links_retained": 0,
+   "data_links_fresh": 0,
+   "data_links_removed": [],
+   "data_links_added": [],
+   "data_link_set_changed": false,
+   "visible_text_changed": true,
+   "text_fragments_removed_count": 195,
+   "text_fragments_added_count": 101,
+   "text_fragments_removed_sample": [
+    "/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/bulletins/theeffectsoftaxesandbenefitsonhouseholdincome/2024",
+    "Effects of taxes and benefits on UK household income: financial year ending 2024",
+    "25 September 2025",
+    "In financial year ending (FYE) 2024:",
+    "Median equivalised household income in the UK before taxes and benefits was \u00a338,900, increasing to \u00a341,900 after taxes and benefits."
+   ],
+   "text_fragments_added_sample": [
+    "/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/bulletins/theeffectsoftaxesandbenefitsonhouseholdincome/financialyearending2025",
+    "Effects of taxes and benefits on UK household income: financial year ending 2025",
+    "3 December 2026",
+    "In the financial year ending (FYE) 2025:",
+    "Median equivalised household income in the UK before taxes and benefits was \u00a341,300, increasing to \u00a345,700 after all taxes and benefits; this is based on estima"
+   ]
+  },
+  {
+   "id": "explain-ons-etb-fye2016",
+   "file": "explain/ons-etb-fye2016.html",
+   "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/bulletins/theeffectsoftaxesandbenefitsonhouseholdincome/financialyearending2016",
+   "retained_bytes": 145614,
+   "fresh_bytes": 145621,
+   "last_modified": null,
+   "retained_at_utc": "2026-11-03T10:00:47Z",
+   "kind": "html",
+   "data_links_retained": 7,
+   "data_links_fresh": 7,
+   "data_links_removed": [],
+   "data_links_added": [],
+   "data_link_set_changed": false,
+   "visible_text_changed": false,
+   "text_fragments_removed_count": 0,
+   "text_fragments_added_count": 0,
+   "text_fragments_removed_sample": [],
+   "text_fragments_added_sample": []
+  },
+  {
+   "id": "explain-ons-psf-2023-03",
+   "file": "explain/ons-psf-march2023.html",
+   "url": "https://www.ons.gov.uk/economy/governmentpublicsectorandtaxes/publicsectorfinance/bulletins/publicsectorfinances/march2023",
+   "retained_bytes": 126031,
+   "fresh_bytes": 126013,
+   "last_modified": null,
+   "retained_at_utc": "2026-11-02T10:26:23Z",
+   "kind": "html",
+   "data_links_retained": 0,
+   "data_links_fresh": 0,
+   "data_links_removed": [],
+   "data_links_added": [],
+   "data_link_set_changed": false,
+   "visible_text_changed": false,
+   "text_fragments_removed_count": 0,
+   "text_fragments_added_count": 0,
+   "text_fragments_removed_sample": [],
+   "text_fragments_added_sample": []
+  },
+  {
+   "id": "explain-ons-travel-2021",
+   "file": "explain/ons-travel-trends-2021.html",
+   "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/leisureandtourism/articles/traveltrends/2021",
+   "retained_bytes": 91217,
+   "fresh_bytes": 91201,
+   "last_modified": null,
+   "retained_at_utc": "2026-11-02T10:26:26Z",
+   "kind": "html",
+   "data_links_retained": 0,
+   "data_links_fresh": 0,
+   "data_links_removed": [],
+   "data_links_added": [],
+   "data_link_set_changed": false,
+   "visible_text_changed": false,
+   "text_fragments_removed_count": 0,
+   "text_fragments_added_count": 0,
+   "text_fragments_removed_sample": [],
+   "text_fragments_added_sample": []
+  },
+  {
+   "id": "explain-ons-travel-2022",
+   "file": "explain/ons-travel-trends-2022.html",
+   "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/leisureandtourism/articles/traveltrends/2022",
+   "retained_bytes": 91015,
+   "fresh_bytes": 90999,
+   "last_modified": null,
+   "retained_at_utc": "2026-11-02T10:26:30Z",
+   "kind": "html",
+   "data_links_retained": 0,
+   "data_links_fresh": 0,
+   "data_links_removed": [],
+   "data_links_added": [],
+   "data_link_set_changed": false,
+   "visible_text_changed": false,
+   "text_fragments_removed_count": 0,
+   "text_fragments_added_count": 0,
+   "text_fragments_removed_sample": [],
+   "text_fragments_added_sample": []
+  },
+  {
+   "id": "explain-ehs-2023-24-rented-report",
+   "file": "explain/ehs-2023-24-rented-sectors.html",
+   "url": "https://www.gov.uk/government/statistics/english-housing-survey-2023-to-2024-rented-sectors/english-housing-survey-2023-24-rented-sectors",
+   "retained_bytes": 293768,
+   "fresh_bytes": 293768,
+   "last_modified": null,
+   "retained_at_utc": "2026-11-02T10:27:31Z",
+   "kind": "html",
+   "data_links_retained": 32,
+   "data_links_fresh": 32,
+   "data_links_removed": [],
+   "data_links_added": [],
+   "data_link_set_changed": false,
+   "visible_text_changed": false,
+   "text_fragments_removed_count": 0,
+   "text_fragments_added_count": 0,
+   "text_fragments_removed_sample": [],
+   "text_fragments_added_sample": []
+  },
+  {
+   "id": "explain-ehs-2024-25-ch1",
+   "file": "explain/ehs-2024-25-chapter-1.html",
+   "url": "https://www.gov.uk/government/statistics/chapters-for-english-housing-survey-2024-to-2025-headline-findings-on-demographics-and-household-resilience/chapter-1-profile-of-households-and-dwellings",
+   "retained_bytes": 133900,
+   "fresh_bytes": 133900,
+   "last_modified": null,
+   "retained_at_utc": "2026-11-02T10:28:25Z",
+   "kind": "html",
+   "data_links_retained": 11,
+   "data_links_fresh": 11,
+   "data_links_removed": [],
+   "data_links_added": [],
+   "data_link_set_changed": false,
+   "visible_text_changed": false,
+   "text_fragments_removed_count": 0,
+   "text_fragments_added_count": 0,
+   "text_fragments_removed_sample": [],
+   "text_fragments_added_sample": []
+  },
+  {
+   "id": "explain-ehs-2024-25-ch2",
+   "file": "explain/ehs-2024-25-chapter-2.html",
+   "url": "https://www.gov.uk/government/statistics/chapters-for-english-housing-survey-2024-to-2025-headline-findings-on-demographics-and-household-resilience/chapter-2-housing-costs-and-affordability",
+   "retained_bytes": 107313,
+   "fresh_bytes": 107313,
+   "last_modified": null,
+   "retained_at_utc": "2026-11-02T10:28:29Z",
+   "kind": "html",
+   "data_links_retained": 6,
+   "data_links_fresh": 6,
+   "data_links_removed": [],
+   "data_links_added": [],
+   "data_link_set_changed": false,
+   "visible_text_changed": false,
+   "text_fragments_removed_count": 0,
+   "text_fragments_added_count": 0,
+   "text_fragments_removed_sample": [],
+   "text_fragments_added_sample": []
+  },
+  {
+   "id": "explain-hmrc-spi-2324-commentary",
+   "file": "explain/hmrc-spi-2023-24-commentary.html",
+   "url": "https://www.gov.uk/government/statistics/personal-incomes-statistics-for-the-tax-year-2023-to-2024/personal-incomes-statistics-2023-to-2024-commentary",
+   "retained_bytes": 213855,
+   "fresh_bytes": 213865,
+   "last_modified": null,
+   "retained_at_utc": "2026-11-02T15:15:33Z",
+   "kind": "html",
+   "data_links_retained": 15,
+   "data_links_fresh": 15,
+   "data_links_removed": [],
+   "data_links_added": [],
+   "data_link_set_changed": false,
+   "visible_text_changed": false,
+   "text_fragments_removed_count": 0,
+   "text_fragments_added_count": 0,
+   "text_fragments_removed_sample": [],
+   "text_fragments_added_sample": []
+  },
+  {
+   "id": "explain-hmrc-spi-quality",
+   "file": "explain/hmrc-spi-quality-report.html",
+   "url": "https://www.gov.uk/government/statistics/personal-incomes-statistics-for-the-tax-year-2023-to-2024/background-quality-report-personal-income-statistics-release",
+   "retained_bytes": 240912,
+   "fresh_bytes": 240912,
+   "last_modified": null,
+   "retained_at_utc": "2026-11-02T15:15:37Z",
+   "kind": "html",
+   "data_links_retained": 2,
+   "data_links_fresh": 2,
+   "data_links_removed": [],
+   "data_links_added": [],
+   "data_link_set_changed": false,
+   "visible_text_changed": false,
+   "text_fragments_removed_count": 0,
+   "text_fragments_added_count": 0,
+   "text_fragments_removed_sample": [],
+   "text_fragments_added_sample": []
+  },
+  {
+   "id": "ni-de-enrolments-2025-26",
+   "file": "nations/ni-school-enrolments-2025-26-page.html",
+   "url": "https://www.education-ni.gov.uk/publications/school-enrolments-202526-statistical-bulletins",
+   "retained_bytes": 33612,
+   "fresh_bytes": 33612,
+   "last_modified": "Sat, 05 Dec 2026 16:53:10 GMT",
+   "retained_at_utc": "2026-11-02T15:17:56Z",
+   "kind": "html",
+   "data_links_retained": 0,
+   "data_links_fresh": 0,
+   "data_links_removed": [],
+   "data_links_added": [],
+   "data_link_set_changed": false,
+   "visible_text_changed": false,
+   "text_fragments_removed_count": 0,
+   "text_fragments_added_count": 0,
+   "text_fragments_removed_sample": [],
+   "text_fragments_added_sample": []
+  },
+  {
+   "id": "wales-dwelling-stock-meta",
+   "file": "nations/wales-dwelling-stock-metadata.json",
+   "url": "https://api.stats.gov.wales/v1/6476cc20-ddeb-46a5-be64-10a23c8a159f",
+   "retained_bytes": 16672,
+   "fresh_bytes": 14819,
+   "last_modified": null,
+   "retained_at_utc": "2026-11-02T15:20:59Z",
+   "kind": "json",
+   "old_leaves": 276,
+   "new_leaves": 221,
+   "paths_only_in_retained": 55,
+   "paths_only_in_fresh": 0,
+   "revised_values_count": 18,
+   "revised_values_sample": [
+    {
+     "path": "/dimensions/0/id",
+     "old": "955abbf2-b8b1-45c0-a830-99c8948b76aa",
+     "new": "485adaf0-3618-4695-8c15-10d9f47d45d4"
+    },
+    {
+     "path": "/dimensions/0/type",
+     "old": "date",
+     "new": "lookup_table"
+    },
+    {
+     "path": "/dimensions/0/factTableColumn",
+     "old": "YearCode",
+     "new": "AreaCode"
+    },
+    {
+     "path": "/dimensions/0/metadata/0/name",
+     "old": "Period",
+     "new": "Area"
+    },
+    {
+     "path": "/dimensions/0/metadata/1/name",
+     "old": "Cyfnod",
+     "new": "Ardal"
+    }
+   ],
+   "builder_grep_basename": [],
+   "builder_files_naming_source_id": []
+  },
+  {
+   "id": "etb-hist-page",
+   "file": "etb/hist-dataset-page.html",
+   "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/theeffectsoftaxesandbenefitsonhouseholdincomehistoricaldatasets",
+   "retained_bytes": 66208,
+   "fresh_bytes": 66208,
+   "last_modified": null,
+   "retained_at_utc": "2026-11-02T16:10:53Z",
+   "kind": "html",
+   "data_links_retained": 10,
+   "data_links_fresh": 10,
+   "data_links_removed": [],
+   "data_links_added": [],
+   "data_link_set_changed": false,
+   "visible_text_changed": false,
+   "text_fragments_removed_count": 0,
+   "text_fragments_added_count": 0,
+   "text_fragments_removed_sample": [],
+   "text_fragments_added_sample": []
+  },
+  {
+   "id": "nomis-ashe-item-codes",
+   "file": "nomis/ashe-item-codes.json",
+   "url": "https://www.nomisweb.co.uk/api/v01/dataset/NM_30_1/item.def.sdmx.json",
+   "retained_bytes": 3907,
+   "fresh_bytes": 3907,
+   "last_modified": null,
+   "retained_at_utc": "2026-11-02T16:28:25Z",
+   "kind": "json",
+   "old_leaves": 122,
+   "new_leaves": 122,
+   "paths_only_in_retained": 0,
+   "paths_only_in_fresh": 0,
+   "revised_values_count": 1,
+   "revised_values_sample": [
+    {
+     "path": "/structure/header/prepared",
+     "old": "2026-11-02T16:28:25Z",
+     "new": "2026-12-06T17:53:47Z"
+    }
+   ],
+   "builder_grep_basename": [],
+   "builder_files_naming_source_id": [
+    "builder/sources.py"
+   ]
+  },
+  {
+   "id": "nomis-ashe-percentiles",
+   "file": "nomis/ashe-resident-uk-weekly-percentiles.csv",
+   "url": "https://www.nomisweb.co.uk/api/v01/dataset/NM_30_1.data.csv?geography=2092957697&date=latestMINUS28-latest&sex=7,8&pay=1&measures=20100,20701&select=date_name,geography_name,sex,sex_name,item,item_name,pay_name,measures,measures_name,obs_value,obs_status,obs_status_name",
+   "retained_bytes": 185080,
+   "fresh_bytes": 192774,
+   "last_modified": null,
+   "retained_at_utc": "2026-11-02T16:28:29Z",
+   "kind": "csv",
+   "old_rows": 1441,
+   "new_rows": 1501,
+   "keyed_on": "all columns except observation value and status",
+   "rows_only_in_retained_count": 0,
+   "rows_only_in_retained_sample": [],
+   "rows_only_in_fresh_count": 60,
+   "rows_only_in_fresh_sample": [
+    "2026 | United Kingdom | 7 | Total | 1 | Number of jobs | Weekly pay - gross | 20100 | Value",
+    "2026 | United Kingdom | 7 | Total | 1 | Number of jobs | Weekly pay - gross | 20701 | Confidence",
+    "2026 | United Kingdom | 7 | Total | 2 | Median | Weekly pay - gross | 20100 | Value",
+    "2026 | United Kingdom | 7 | Total | 2 | Median | Weekly pay - gross | 20701 | Confidence",
+    "2026 | United Kingdom | 7 | Total | 3 | Annual percentage change - median | Weekly pay - gross | 20100 | Value",
+    "2026 | United Kingdom | 8 | Full Time Workers | 13 | 75 percentile | Weekly pay - gross | 20701 | Confidence",
+    "2026 | United Kingdom | 8 | Full Time Workers | 14 | 80 percentile | Weekly pay - gross | 20100 | Value",
+    "2026 | United Kingdom | 8 | Full Time Workers | 14 | 80 percentile | Weekly pay - gross | 20701 | Confidence",
+    "2026 | United Kingdom | 8 | Full Time Workers | 15 | 90 percentile | Weekly pay - gross | 20100 | Value",
+    "2026 | United Kingdom | 8 | Full Time Workers | 15 | 90 percentile | Weekly pay - gross | 20701 | Confidence"
+   ],
+   "revised_cells_count": 34,
+   "revised_cells_sample": [
+    {
+     "row": "2025 | United Kingdom | 7 | Total | 2 | Median | Weekly pay - gross | 20100 | Value",
+     "column": "OBS_VALUE",
+     "old": "642.5",
+     "new": "641.7"
+    },
+    {
+     "row": "2025 | United Kingdom | 7 | Total | 3 | Annual percentage change - median | Weekly pay - gross | 20100 | Value",
+     "column": "OBS_VALUE",
+     "old": "4.7",
+     "new": "4.6"
+    },
+    {
+     "row": "2025 | United Kingdom | 7 | Total | 4 | Mean | Weekly pay - gross | 20100 | Value",
+     "column": "OBS_VALUE",
+     "old": "757.5",
+     "new": "761.1"
+    },
+    {
+     "row": "2025 | United Kingdom | 7 | Total | 4 | Mean | Weekly pay - gross | 20701 | Confidence",
+     "column": "OBS_VALUE",
+     "old": "0.2",
+     "new": "0.3"
+    },
+    {
+     "row": "2025 | United Kingdom | 7 | Total | 5 | Annual percentage change - mean | Weekly pay - gross | 20100 | Value",
+     "column": "OBS_VALUE",
+     "old": "5.7",
+     "new": "6.2"
+    }
+   ],
+   "builder_grep_basename": [
+    "builder/data_life_extra.py:25"
+   ],
+   "builder_files_naming_source_id": [
+    "builder/data_life_extra.py",
+    "builder/pages_history.py",
+    "builder/pages_life.py",
+    "builder/sources.py"
+   ]
+  },
+  {
+   "id": "nomis-wfj-search",
+   "file": "nomis/wfj-search.json",
+   "url": "https://www.nomisweb.co.uk/api/v01/dataset/def.sdmx.json?search=*workforce*",
+   "retained_bytes": 11168,
+   "fresh_bytes": 11168,
+   "last_modified": null,
+   "retained_at_utc": "2026-11-02T16:28:35Z",
+   "kind": "json",
+   "old_leaves": 323,
+   "new_leaves": 323,
+   "paths_only_in_retained": 0,
+   "paths_only_in_fresh": 0,
+   "revised_values_count": 1,
+   "revised_values_sample": [
+    {
+     "path": "/structure/header/prepared",
+     "old": "2026-11-02T16:28:32Z",
+     "new": "2026-12-06T17:53:49Z"
+    }
+   ],
+   "builder_grep_basename": [],
+   "builder_files_naming_source_id": []
+  },
+  {
+   "id": "nomis-wfj-def",
+   "file": "nomis/wfj-def.json",
+   "url": "https://www.nomisweb.co.uk/api/v01/dataset/NM_130_1.def.sdmx.json",
+   "retained_bytes": 2828,
+   "fresh_bytes": 2828,
+   "last_modified": null,
+   "retained_at_utc": "2026-11-02T16:28:39Z",
+   "kind": "json",
+   "old_leaves": 77,
+   "new_leaves": 77,
+   "paths_only_in_retained": 0,
+   "paths_only_in_fresh": 0,
+   "revised_values_count": 1,
+   "revised_values_sample": [
+    {
+     "path": "/structure/header/prepared",
+     "old": "2026-11-02T16:28:39Z",
+     "new": "2026-12-06T17:53:52Z"
+    }
+   ],
+   "builder_grep_basename": [],
+   "builder_files_naming_source_id": []
+  },
+  {
+   "id": "ons-affordability-page",
+   "file": "ons/affordability-workplace-page.html",
+   "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/housing/datasets/ratioofhousepricetoworkplacebasedearningslowerquartileandmedian",
+   "retained_bytes": 41924,
+   "fresh_bytes": 41924,
+   "last_modified": null,
+   "retained_at_utc": "2026-11-02T16:28:49Z",
+   "kind": "html",
+   "data_links_retained": 1,
+   "data_links_fresh": 1,
+   "data_links_removed": [],
+   "data_links_added": [],
+   "data_link_set_changed": false,
+   "visible_text_changed": false,
+   "text_fragments_removed_count": 0,
+   "text_fragments_added_count": 0,
+   "text_fragments_removed_sample": [],
+   "text_fragments_added_sample": []
+  },
+  {
+   "id": "ons-jobs02-page",
+   "file": "ons/jobs02-page.html",
+   "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/datasets/workforcejobsbyindustryjobs02",
+   "retained_bytes": 42551,
+   "fresh_bytes": 42551,
+   "last_modified": null,
+   "retained_at_utc": "2026-11-02T16:28:53Z",
+   "kind": "html",
+   "data_links_retained": 1,
+   "data_links_fresh": 1,
+   "data_links_removed": [],
+   "data_links_added": [],
+   "data_link_set_changed": false,
+   "visible_text_changed": false,
+   "text_fragments_removed_count": 0,
+   "text_fragments_added_count": 0,
+   "text_fragments_removed_sample": [],
+   "text_fragments_added_sample": []
+  },
+  {
+   "id": "nomis-wfj-industry-codes",
+   "file": "nomis/wfj-industry-codes.json",
+   "url": "https://www.nomisweb.co.uk/api/v01/dataset/NM_130_1/industry.def.sdmx.json?search=*",
+   "retained_bytes": 1025,
+   "fresh_bytes": 1025,
+   "last_modified": null,
+   "retained_at_utc": "2026-11-02T16:30:51Z",
+   "kind": "json",
+   "old_leaves": 28,
+   "new_leaves": 28,
+   "paths_only_in_retained": 0,
+   "paths_only_in_fresh": 0,
+   "revised_values_count": 1,
+   "revised_values_sample": [
+    {
+     "path": "/structure/header/prepared",
+     "old": "2026-11-02T16:30:51Z",
+     "new": "2026-12-06T17:53:56Z"
+    }
+   ],
+   "builder_grep_basename": [],
+   "builder_files_naming_source_id": []
+  },
+  {
+   "id": "nomis-wfj-industry-types",
+   "file": "nomis/wfj-industry-types.json",
+   "url": "https://www.nomisweb.co.uk/api/v01/dataset/NM_130_1/industry/types.def.sdmx.json",
+   "retained_bytes": 684,
+   "fresh_bytes": 684,
+   "last_modified": null,
+   "retained_at_utc": "2026-11-02T16:30:55Z",
+   "kind": "json",
+   "old_leaves": 17,
+   "new_leaves": 17,
+   "paths_only_in_retained": 0,
+   "paths_only_in_fresh": 0,
+   "revised_values_count": 1,
+   "revised_values_sample": [
+    {
+     "path": "/structure/header/prepared",
+     "old": "2026-11-02T16:30:55Z",
+     "new": "2026-12-06T17:53:57Z"
+    }
+   ],
+   "builder_grep_basename": [],
+   "builder_files_naming_source_id": []
+  },
+  {
+   "id": "nomis-wfj-industry-children",
+   "file": "nomis/wfj-industry-children.json",
+   "url": "https://www.nomisweb.co.uk/api/v01/dataset/NM_130_1/industry/37748736.def.sdmx.json",
+   "retained_bytes": 1025,
+   "fresh_bytes": 1025,
+   "last_modified": null,
+   "retained_at_utc": "2026-11-02T16:30:59Z",
+   "kind": "json",
+   "old_leaves": 28,
+   "new_leaves": 28,
+   "paths_only_in_retained": 0,
+   "paths_only_in_fresh": 0,
+   "revised_values_count": 1,
+   "revised_values_sample": [
+    {
+     "path": "/structure/header/prepared",
+     "old": "2026-11-02T16:30:58Z",
+     "new": "2026-12-06T17:53:58Z"
+    }
+   ],
+   "builder_grep_basename": [],
+   "builder_files_naming_source_id": []
+  },
+  {
+   "id": "explain-ons-lfs-qmi",
+   "file": "explain/ons-lfs-qmi.html",
+   "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/methodologies/labourforcesurveylfsqmi",
+   "retained_bytes": 76368,
+   "fresh_bytes": 76368,
+   "last_modified": null,
+   "retained_at_utc": "2026-11-02T16:23:52Z",
+   "kind": "html",
+   "data_links_retained": 0,
+   "data_links_fresh": 0,
+   "data_links_removed": [],
+   "data_links_added": [],
+   "data_link_set_changed": false,
+   "visible_text_changed": false,
+   "text_fragments_removed_count": 0,
+   "text_fragments_added_count": 0,
+   "text_fragments_removed_sample": [],
+   "text_fragments_added_sample": []
+  },
+  {
+   "id": "ons-families-households-page",
+   "file": "ons/families-households-page.html",
+   "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/families/datasets/familiesandhouseholdsfamiliesandhouseholds",
+   "retained_bytes": 43283,
+   "fresh_bytes": 43283,
+   "last_modified": null,
+   "retained_at_utc": "2026-11-02T18:33:00Z",
+   "kind": "html",
+   "data_links_retained": 1,
+   "data_links_fresh": 1,
+   "data_links_removed": [],
+   "data_links_added": [],
+   "data_link_set_changed": false,
+   "visible_text_changed": false,
+   "text_fragments_removed_count": 0,
+   "text_fragments_added_count": 0,
+   "text_fragments_removed_sample": [],
+   "text_fragments_added_sample": []
+  },
+  {
+   "id": "oecd-gov-cofog",
+   "file": "oecd/gov-at-a-glance-expenditure-by-function-gdp.csv",
+   "url": "https://sdmx.oecd.org/public/rest/data/OECD.GOV.GIP,DSD_GOV_COFOG@DF_GOV_COFOG_YU,/A..GE.PT_B1GQ.S13.GF01+GF02+GF03+GF04+GF05+GF06+GF07+GF08+GF09+GF10..?startPeriod=2015&format=csvfilewithlabels",
+   "retained_bytes": 1431297,
+   "fresh_bytes": 1431300,
+   "last_modified": "2024-03-12",
+   "retained_at_utc": "2026-11-02T20:18:52Z",
+   "kind": "csv",
+   "old_rows": 4021,
+   "new_rows": 4021,
+   "keyed_on": "all columns except observation value and status",
+   "rows_only_in_retained_count": 0,
+   "rows_only_in_retained_sample": [],
+   "rows_only_in_fresh_count": 0,
+   "rows_only_in_fresh_sample": [],
+   "revised_cells_count": 20,
+   "revised_cells_sample": [
+    {
+     "row": "DATAFLOW | OECD.GOV.GIP:DSD_GOV_COFOG@DF_GOV_COFOG_YU(1.0) | Public finance by function - government at a glance indicators, yearly updates | I | A | Annual | COL | Colombia | GE | Government expenditure | PT_B1GQ | Percentage of GDP | S13 | General government | GF09 | Education | YU | Yearly updates | PF | Public finance | 2024 |  | 0 | Units | _Z | Not applicable |  | ",
+     "column": "OBS_VALUE",
+     "old": "3.428",
+     "new": "3.875"
+    },
+    {
+     "row": "DATAFLOW | OECD.GOV.GIP:DSD_GOV_COFOG@DF_GOV_COFOG_YU(1.0) | Public finance by function - government at a glance indicators, yearly updates | I | A | Annual | COL | Colombia | GE | Government expenditure | PT_B1GQ | Percentage of GDP | S13 | General government | GF01 | General public services | YU | Yearly updates | PF | Public finance | 2024 |  | 0 | Units | _Z | Not applicable |  | ",
+     "column": "OBS_VALUE",
+     "old": "6.82",
+     "new": "6.61"
+    },
+    {
+     "row": "DATAFLOW | OECD.GOV.GIP:DSD_GOV_COFOG@DF_GOV_COFOG_YU(1.0) | Public finance by function - government at a glance indicators, yearly updates | I | A | Annual | COL | Colombia | GE | Government expenditure | PT_B1GQ | Percentage of GDP | S13 | General government | GF03 | Public order and safety | YU | Yearly updates | PF | Public finance | 2024 |  | 0 | Units | _Z | Not applicable |  | ",
+     "column": "OBS_VALUE",
+     "old": "1.919",
+     "new": "2.077"
+    },
+    {
+     "row": "DATAFLOW | OECD.GOV.GIP:DSD_GOV_COFOG@DF_GOV_COFOG_YU(1.0) | Public finance by function - government at a glance indicators, yearly updates | I | A | Annual | COL | Colombia | GE | Government expenditure | PT_B1GQ | Percentage of GDP | S13 | General government | GF10 | Social protection | YU | Yearly updates | PF | Public finance | 2024 |  | 0 | Units | _Z | Not applicable |  | ",
+     "column": "OBS_VALUE",
+     "old": "8.909",
+     "new": "10.362"
+    },
+    {
+     "row": "DATAFLOW | OECD.GOV.GIP:DSD_GOV_COFOG@DF_GOV_COFOG_YU(1.0) | Public finance by function - government at a glance indicators, yearly updates | I | A | Annual | COL | Colombia | GE | Government expenditure | PT_B1GQ | Percentage of GDP | S13 | General government | GF02 | Defence | YU | Yearly updates | PF | Public finance | 2024 |  | 0 | Units | _Z | Not applicable |  | ",
+     "column": "OBS_VALUE",
+     "old": "0.911",
+     "new": "1.079"
+    }
+   ],
+   "builder_grep_basename": [
+    "builder/data_intl.py:27"
+   ],
+   "builder_files_naming_source_id": [
+    "builder/data_intl.py",
+    "builder/pages_defence.py",
+    "builder/pages_intl.py",
+    "builder/sources.py"
+   ]
+  },
+  {
+   "id": "oecd-finmark-irlt",
+   "file": "oecd/finmark-long-term-rates-g7.csv",
+   "url": "https://sdmx.oecd.org/public/rest/data/OECD.SDD.STES,DSD_STES@DF_FINMARK,/CAN+FRA+DEU+ITA+JPN+GBR+USA.A+M.IRLT......?startPeriod=1990&format=csvfilewithlabels",
+   "retained_bytes": 906287,
+   "fresh_bytes": 910470,
+   "last_modified": "2023-11-08",
+   "retained_at_utc": "2026-11-03T09:32:36Z",
+   "kind": "csv",
+   "old_rows": 3325,
+   "new_rows": 3337,
+   "keyed_on": "all columns except observation value and status",
+   "rows_only_in_retained_count": 0,
+   "rows_only_in_retained_sample": [],
+   "rows_only_in_fresh_count": 12,
+   "rows_only_in_fresh_sample": [
+    "DATAFLOW | OECD.SDD.STES:DSD_STES@DF_FINMARK(4.0) | Financial market | I | FRA | France | M | Monthly | IRLT | Long-term interest rates | PA | Percent per annum | _Z | Not applicable | _Z | Not applicable | _Z | Not applicable | _Z | Not applicable | N | National | 2026-10 |  | 0 | Units | 2 | Two |  | ",
+    "DATAFLOW | OECD.SDD.STES:DSD_STES@DF_FINMARK(4.0) | Financial market | I | ITA | Italy | M | Monthly | IRLT | Long-term interest rates | PA | Percent per annum | _Z | Not applicable | _Z | Not applicable | _Z | Not applicable | _Z | Not applicable | N | National | 2026-10 |  | 0 | Units | 2 | Two |  | ",
+    "DATAFLOW | OECD.SDD.STES:DSD_STES@DF_FINMARK(4.0) | Financial market | I | DEU | Germany | M | Monthly | IRLT | Long-term interest rates | PA | Percent per annum | _Z | Not applicable | _Z | Not applicable | _Z | Not applicable | _Z | Not applicable | N | National | 2026-11 |  | 0 | Units | 2 | Two |  | ",
+    "DATAFLOW | OECD.SDD.STES:DSD_STES@DF_FINMARK(4.0) | Financial market | I | CAN | Canada | M | Monthly | IRLT | Long-term interest rates | PA | Percent per annum | _Z | Not applicable | _Z | Not applicable | _Z | Not applicable | _Z | Not applicable | N | National | 2026-11 |  | 0 | Units | 2 | Two |  | ",
+    "DATAFLOW | OECD.SDD.STES:DSD_STES@DF_FINMARK(4.0) | Financial market | I | FRA | France | M | Monthly | IRLT | Long-term interest rates | PA | Percent per annum | _Z | Not applicable | _Z | Not applicable | _Z | Not applicable | _Z | Not applicable | N | National | 2026-11 |  | 0 | Units | 2 | Two |  | ",
+    "DATAFLOW | OECD.SDD.STES:DSD_STES@DF_FINMARK(4.0) | Financial market | I | USA | United States | M | Monthly | IRLT | Long-term interest rates | PA | Percent per annum | _Z | Not applicable | _Z | Not applicable | _Z | Not applicable | _Z | Not applicable | N | National | 2026-11 |  | 0 | Units | 2 | Two |  | ",
+    "DATAFLOW | OECD.SDD.STES:DSD_STES@DF_FINMARK(4.0) | Financial market | I | JPN | Japan | M | Monthly | IRLT | Long-term interest rates | PA | Percent per annum | _Z | Not applicable | _Z | Not applicable | _Z | Not applicable | _Z | Not applicable | N | National | 2026-10 |  | 0 | Units | 2 | Two |  | ",
+    "DATAFLOW | OECD.SDD.STES:DSD_STES@DF_FINMARK(4.0) | Financial market | I | GBR | United Kingdom | M | Monthly | IRLT | Long-term interest rates | PA | Percent per annum | _Z | Not applicable | _Z | Not applicable | _Z | Not applicable | _Z | Not applicable | N | National | 2026-10 |  | 0 | Units | 2 | Two |  | ",
+    "DATAFLOW | OECD.SDD.STES:DSD_STES@DF_FINMARK(4.0) | Financial market | I | USA | United States | M | Monthly | IRLT | Long-term interest rates | PA | Percent per annum | _Z | Not applicable | _Z | Not applicable | _Z | Not applicable | _Z | Not applicable | N | National | 2026-10 |  | 0 | Units | 2 | Two |  | ",
+    "DATAFLOW | OECD.SDD.STES:DSD_STES@DF_FINMARK(4.0) | Financial market | I | CAN | Canada | M | Monthly | IRLT | Long-term interest rates | PA | Percent per annum | _Z | Not applicable | _Z | Not applicable | _Z | Not applicable | _Z | Not applicable | N | National | 2026-10 |  | 0 | Units | 2 | Two |  | "
+   ],
+   "revised_cells_count": 475,
+   "revised_cells_sample": [
+    {
+     "row": "DATAFLOW | OECD.SDD.STES:DSD_STES@DF_FINMARK(4.0) | Financial market | I | CAN | Canada | M | Monthly | IRLT | Long-term interest rates | PA | Percent per annum | _Z | Not applicable | _Z | Not applicable | _Z | Not applicable | _Z | Not applicable | N | National | 2026-08 |  | 0 | Units | 2 | Two |  | ",
+     "column": "OBS_VALUE",
+     "old": "3.675",
+     "new": "3.702222"
+    },
+    {
+     "row": "DATAFLOW | OECD.SDD.STES:DSD_STES@DF_FINMARK(4.0) | Financial market | I | CAN | Canada | M | Monthly | IRLT | Long-term interest rates | PA | Percent per annum | _Z | Not applicable | _Z | Not applicable | _Z | Not applicable | _Z | Not applicable | N | National | 2026-09 |  | 0 | Units | 2 | Two |  | ",
+     "column": "OBS_VALUE",
+     "old": "3.8825",
+     "new": "3.920714"
+    },
+    {
+     "row": "DATAFLOW | OECD.SDD.STES:DSD_STES@DF_FINMARK(4.0) | Financial market | I | CAN | Canada | M | Monthly | IRLT | Long-term interest rates | PA | Percent per annum | _Z | Not applicable | _Z | Not applicable | _Z | Not applicable | _Z | Not applicable | N | National | 2026-07 |  | 0 | Units | 2 | Two |  | ",
+     "column": "OBS_VALUE",
+     "old": "3.65",
+     "new": "3.547273"
+    },
+    {
+     "row": "DATAFLOW | OECD.SDD.STES:DSD_STES@DF_FINMARK(4.0) | Financial market | I | FRA | France | A | Annual | IRLT | Long-term interest rates | PA | Percent per annum | _Z | Not applicable | _Z | Not applicable | _Z | Not applicable | _Z | Not applicable | N | National | 1990 |  | 0 | Units | 2 | Two |  | ",
+     "column": "OBS_VALUE",
+     "old": "9.916667",
+     "new": "9.915916"
+    },
+    {
+     "row": "DATAFLOW | OECD.SDD.STES:DSD_STES@DF_FINMARK(4.0) | Financial market | I | FRA | France | A | Annual | IRLT | Long-term interest rates | PA | Percent per annum | _Z | Not applicable | _Z | Not applicable | _Z | Not applicable | _Z | Not applicable | N | National | 1991 |  | 0 | Units | 2 | Two |  | ",
+     "column": "OBS_VALUE",
+     "old": "9.038333",
+     "new": "9.038083"
+    }
+   ],
+   "builder_grep_basename": [
+    "builder/data_borrow.py:28"
+   ],
+   "builder_files_naming_source_id": [
+    "builder/data_borrow.py",
+    "builder/pages_borrow.py",
+    "builder/sources.py"
+   ]
+  },
+  {
+   "id": "explain-dmo-about-gilts",
+   "file": "explain/dmo-about-gilts.html",
+   "url": "https://www.dmo.gov.uk/responsibilities/gilt-market/about-gilts/",
+   "retained_bytes": 64165,
+   "fresh_bytes": 64165,
+   "last_modified": null,
+   "retained_at_utc": "2026-11-03T09:37:31Z",
+   "kind": "html",
+   "data_links_retained": 0,
+   "data_links_fresh": 0,
+   "data_links_removed": [],
+   "data_links_added": [],
+   "data_link_set_changed": false,
+   "visible_text_changed": false,
+   "text_fragments_removed_count": 0,
+   "text_fragments_added_count": 0,
+   "text_fragments_removed_sample": [],
+   "text_fragments_added_sample": []
+  },
+  {
+   "id": "explain-obr-debt-interest",
+   "file": "explain/obr-debt-interest.html",
+   "url": "https://obr.uk/forecasts-in-depth/tax-by-tax-spend-by-spend/debt-interest-central-government-net/",
+   "retained_bytes": 132342,
+   "fresh_bytes": 132772,
+   "last_modified": "Wed, 09 Jul 2025 14:12:55 GMT",
+   "retained_at_utc": "2026-11-03T09:37:34Z",
+   "kind": "html",
+   "data_links_retained": 0,
+   "data_links_fresh": 0,
+   "data_links_removed": [],
+   "data_links_added": [],
+   "data_link_set_changed": false,
+   "visible_text_changed": true,
+   "text_fragments_removed_count": 1,
+   "text_fragments_added_count": 1,
+   "text_fragments_removed_sample": [
+    "Economic and fiscal outlook \u2013 October 2026"
+   ],
+   "text_fragments_added_sample": [
+    "Latest FER"
+   ]
+  },
+  {
+   "id": "explain-obr-additional-rate-2012",
+   "file": "explain/obr-additional-rate-2012.html",
+   "url": "https://obr.uk/box/the-additional-rate-of-income-tax/",
+   "retained_bytes": 102746,
+   "fresh_bytes": 102197,
+   "last_modified": "Wed, 20 Sep 2017 13:54:24 GMT",
+   "retained_at_utc": "2026-11-04T09:15:36Z",
+   "kind": "html",
+   "data_links_retained": 0,
+   "data_links_fresh": 0,
+   "data_links_removed": [],
+   "data_links_added": [],
+   "data_link_set_changed": false,
+   "visible_text_changed": true,
+   "text_fragments_removed_count": 1,
+   "text_fragments_added_count": 1,
+   "text_fragments_removed_sample": [
+    "Economic and fiscal outlook \u2013 October 2026"
+   ],
+   "text_fragments_added_sample": [
+    "Latest FER"
+   ]
+  },
+  {
+   "id": "explain-obr-additional-rate-2014",
+   "file": "explain/obr-additional-rate-2014.html",
+   "url": "https://obr.uk/box/effect-of-the-additional-rate-of-income-tax-on-receipts/",
+   "retained_bytes": 96158,
+   "fresh_bytes": 95609,
+   "last_modified": "Mon, 11 Sep 2017 12:42:41 GMT",
+   "retained_at_utc": "2026-11-04T09:15:39Z",
+   "kind": "html",
+   "data_links_retained": 0,
+   "data_links_fresh": 0,
+   "data_links_removed": [],
+   "data_links_added": [],
+   "data_link_set_changed": false,
+   "visible_text_changed": true,
+   "text_fragments_removed_count": 1,
+   "text_fragments_added_count": 1,
+   "text_fragments_removed_sample": [
+    "Economic and fiscal outlook \u2013 October 2026"
+   ],
+   "text_fragments_added_sample": [
+    "Latest FER"
+   ]
+  },
+  {
+   "id": "explain-obr-frs-2025",
+   "file": "explain/obr-frs-2025.html",
+   "url": "https://obr.uk/frs/fiscal-risks-and-sustainability-july-2025/",
+   "retained_bytes": 601545,
+   "fresh_bytes": 600996,
+   "last_modified": "Tue, 16 Sep 2025 11:28:57 GMT",
+   "retained_at_utc": "2026-11-03T09:37:37Z",
+   "kind": "html",
+   "data_links_retained": 0,
+   "data_links_fresh": 0,
+   "data_links_removed": [],
+   "data_links_added": [],
+   "data_link_set_changed": false,
+   "visible_text_changed": true,
+   "text_fragments_removed_count": 1,
+   "text_fragments_added_count": 1,
+   "text_fragments_removed_sample": [
+    "Economic and fiscal outlook \u2013 October 2026"
+   ],
+   "text_fragments_added_sample": [
+    "Latest FER"
+   ]
+  },
+  {
+   "id": "explain-obr-efo-oct-2026",
+   "file": "explain/obr-efo-oct-2026.html",
+   "url": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/",
+   "retained_bytes": 890858,
+   "fresh_bytes": 890305,
+   "last_modified": "Fri, 30 Oct 2026 14:32:28 GMT",
+   "retained_at_utc": "2026-11-04T14:18:45Z",
+   "kind": "html",
+   "data_links_retained": 0,
+   "data_links_fresh": 0,
+   "data_links_removed": [],
+   "data_links_added": [],
+   "data_link_set_changed": false,
+   "visible_text_changed": true,
+   "text_fragments_removed_count": 1,
+   "text_fragments_added_count": 2,
+   "text_fragments_removed_sample": [
+    "28 October 2026 \u2013 185.39 KB"
+   ],
+   "text_fragments_added_sample": [
+    "Latest FER",
+    "28 October 2026 \u2013 186.32 KB"
+   ]
+  },
+  {
+   "id": "explain-mac-annual-2025",
+   "file": "explain/mac-annual-2025.html",
+   "url": "https://www.gov.uk/government/publications/migration-advisory-committee-annual-report-2025/migration-advisory-committee-mac-annual-report-2025-accessible",
+   "retained_bytes": 521943,
+   "fresh_bytes": 521943,
+   "last_modified": null,
+   "retained_at_utc": "2026-11-04T09:22:09Z",
+   "kind": "html",
+   "data_links_retained": 41,
+   "data_links_fresh": 41,
+   "data_links_removed": [],
+   "data_links_added": [],
+   "data_link_set_changed": false,
+   "visible_text_changed": false,
+   "text_fragments_removed_count": 0,
+   "text_fragments_added_count": 0,
+   "text_fragments_removed_sample": [],
+   "text_fragments_added_sample": []
+  },
+  {
+   "id": "explain-obr-migration-fiscal",
+   "file": "explain/obr-migration-fiscal-box.html",
+   "url": "https://obr.uk/box/the-impact-of-migration-on-the-fiscal-forecast/",
+   "retained_bytes": 99912,
+   "fresh_bytes": 99363,
+   "last_modified": "Thu, 10 Oct 2024 13:20:04 GMT",
+   "retained_at_utc": "2026-11-04T09:22:12Z",
+   "kind": "html",
+   "data_links_retained": 0,
+   "data_links_fresh": 0,
+   "data_links_removed": [],
+   "data_links_added": [],
+   "data_link_set_changed": false,
+   "visible_text_changed": true,
+   "text_fragments_removed_count": 1,
+   "text_fragments_added_count": 1,
+   "text_fragments_removed_sample": [
+    "Economic and fiscal outlook \u2013 October 2026"
+   ],
+   "text_fragments_added_sample": [
+    "Latest FER"
+   ]
+  },
+  {
+   "id": "explain-obr-migration-gdp",
+   "file": "explain/obr-migration-gdp-box.html",
+   "url": "https://obr.uk/box/net-migration-and-gdp-per-person/",
+   "retained_bytes": 100575,
+   "fresh_bytes": 100026,
+   "last_modified": "Mon, 05 Oct 2026 17:26:12 GMT",
+   "retained_at_utc": "2026-11-04T09:22:15Z",
+   "kind": "html",
+   "data_links_retained": 0,
+   "data_links_fresh": 0,
+   "data_links_removed": [],
+   "data_links_added": [],
+   "data_link_set_changed": false,
+   "visible_text_changed": true,
+   "text_fragments_removed_count": 1,
+   "text_fragments_added_count": 1,
+   "text_fragments_removed_sample": [
+    "Economic and fiscal outlook \u2013 October 2026"
+   ],
+   "text_fragments_added_sample": [
+    "Latest FER"
+   ]
+  },
+  {
+   "id": "explain-ons-ltim-dec2025",
+   "file": "explain/ons-ltim-dec2025.html",
+   "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/internationalmigration/bulletins/longterminternationalmigrationprovisional/yearendingdecember2025",
+   "retained_bytes": 161701,
+   "fresh_bytes": 161645,
+   "last_modified": null,
+   "retained_at_utc": "2026-11-04T09:22:19Z",
+   "kind": "html",
+   "data_links_retained": 0,
+   "data_links_fresh": 0,
+   "data_links_removed": [],
+   "data_links_added": [],
+   "data_link_set_changed": false,
+   "visible_text_changed": true,
+   "text_fragments_removed_count": 2,
+   "text_fragments_added_count": 2,
+   "text_fragments_removed_sample": [
+    "This is the latest release.",
+    "View previous releases"
+   ],
+   "text_fragments_added_sample": [
+    "This is not the latest release.",
+    "View latest release"
+   ]
+  },
+  {
+   "id": "explain-ons-ltim-yearending-dec-2025",
+   "file": "explain/ons-ltim-yearending-dec-2025.html",
+   "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/internationalmigration/bulletins/longterminternationalmigrationprovisional/yearendingdecember2025",
+   "retained_bytes": 161701,
+   "fresh_bytes": 161645,
+   "last_modified": null,
+   "retained_at_utc": "2026-11-04T08:49:55Z",
+   "kind": "html",
+   "data_links_retained": 0,
+   "data_links_fresh": 0,
+   "data_links_removed": [],
+   "data_links_added": [],
+   "data_link_set_changed": false,
+   "visible_text_changed": true,
+   "text_fragments_removed_count": 2,
+   "text_fragments_added_count": 2,
+   "text_fragments_removed_sample": [
+    "This is the latest release.",
+    "View previous releases"
+   ],
+   "text_fragments_added_sample": [
+    "This is not the latest release.",
+    "View latest release"
+   ]
+  },
+  {
+   "id": "explain-ons-uk-emigration-explained",
+   "file": "explain/ons-uk-emigration-explained-2026.html",
+   "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/internationalmigration/articles/ukemigrationexplainedwhatweknowaboutbritsmovingabroad/2026-05-21",
+   "retained_bytes": 79992,
+   "fresh_bytes": 79989,
+   "last_modified": null,
+   "retained_at_utc": "2026-11-04T08:49:58Z",
+   "kind": "html",
+   "data_links_retained": 0,
+   "data_links_fresh": 0,
+   "data_links_removed": [],
+   "data_links_added": [],
+   "data_link_set_changed": false,
+   "visible_text_changed": true,
+   "text_fragments_removed_count": 1,
+   "text_fragments_added_count": 2,
+   "text_fragments_removed_sample": [
+    "UK long-term international migration to year ending December 2025. Includes breakdowns by age, sex, nationality and reason. Official statistics in development."
+   ],
+   "text_fragments_added_sample": [
+    "Released on 26 November 2026",
+    "UK long-term international migration to year ending June 2026. Includes breakdowns by age, sex, nationality and reason. Official statistics in development."
+   ]
+  },
+  {
+   "id": "explain-hmrc-nondom-2025",
+   "file": "explain/hmrc-nondom-commentary-2025.html",
+   "url": "https://www.gov.uk/government/statistics/statistics-on-non-domiciled-taxpayers-in-the-uk/statistical-commentary-on-non-domiciled-taxpayers-in-the-uk",
+   "retained_bytes": 114495,
+   "fresh_bytes": 114495,
+   "last_modified": null,
+   "retained_at_utc": "2026-11-04T08:50:02Z",
+   "kind": "html",
+   "data_links_retained": 8,
+   "data_links_fresh": 8,
+   "data_links_removed": [],
+   "data_links_added": [],
+   "data_link_set_changed": false,
+   "visible_text_changed": false,
+   "text_fragments_removed_count": 0,
+   "text_fragments_added_count": 0,
+   "text_fragments_removed_sample": [],
+   "text_fragments_added_sample": []
+  },
+  {
+   "id": "sfc-asc-appendix-2026",
+   "file": "sfc/ASC-Workforce-Statistical-Appendix-2026.xlsx",
+   "url": "https://www.skillsforcare.org.uk/Adult-Social-Care-Workforce-Data/workforceintelligence/resources/Our-data/ASC-Workforce-Statistical-Appendix-2026.xlsx",
+   "retained_bytes": 1196112,
+   "fresh_bytes": 875084,
+   "last_modified": "Wed, 18 Nov 2026 09:37:20 GMT",
+   "retained_at_utc": "2026-11-09T02:53:13Z",
+   "kind": "xlsx",
+   "members_changed": [
+    "[Content_Types].xml",
+    "docProps/app.xml",
+    "docProps/core.xml",
+    "docProps/custom.xml",
+    "xl/_rels/workbook.xml.rels",
+    "xl/drawings/drawing10.xml",
+    "xl/drawings/drawing11.xml",
+    "xl/drawings/drawing12.xml",
+    "xl/drawings/drawing13.xml",
+    "xl/drawings/drawing14.xml",
+    "xl/drawings/drawing15.xml",
+    "xl/drawings/drawing16.xml",
+    "xl/drawings/drawing17.xml",
+    "xl/drawings/drawing18.xml",
+    "xl/drawings/drawing19.xml",
+    "xl/drawings/drawing20.xml",
+    "xl/drawings/drawing21.xml",
+    "xl/drawings/drawing22.xml",
+    "xl/drawings/drawing23.xml",
+    "xl/drawings/drawing25.xml"
+   ],
+   "members_changed_count": 117,
+   "members_only_in_retained": [
+    "[trash]/0000.dat",
+    "customXml/_rels/item1.xml.rels",
+    "customXml/_rels/item2.xml.rels",
+    "customXml/_rels/item3.xml.rels",
+    "customXml/item1.xml",
+    "customXml/item2.xml",
+    "customXml/item3.xml",
+    "customXml/itemProps1.xml",
+    "customXml/itemProps2.xml",
+    "customXml/itemProps3.xml"
+   ],
+   "members_only_in_fresh": [
+    "xl/printerSettings/printerSettings23.bin",
+    "xl/printerSettings/printerSettings24.bin"
+   ],
+   "cell_comparison": {
+    "sheets_only_in_retained": [],
+    "sheets_only_in_fresh": [],
+    "sheets_with_differences": {
+     " Introduction": {
+      "cells_only_in_fresh": 7,
+      "cells_only_in_retained": 5,
+      "revised_cells": 26
+     },
+     "1. Workforce estimates": {
+      "cells_only_in_fresh": 277,
+      "cells_only_in_retained": 277,
+      "revised_cells": 810
+     },
+     "2.1": {
+      "cells_only_in_fresh": 86,
+      "cells_only_in_retained": 78,
+      "revised_cells": 516
+     },
+     "2.2": {
+      "cells_only_in_fresh": 47,
+      "cells_only_in_retained": 43,
+      "revised_cells": 153
+     },
+     "2.3": {
+      "cells_only_in_fresh": 3,
+      "cells_only_in_retained": 0,
+      "revised_cells": 6
+     },
+     "2.4": {
+      "cells_only_in_fresh": 0,
+      "cells_only_in_retained": 0,
+      "revised_cells": 173
+     },
+     "2.5": {
+      "cells_only_in_fresh": 0,
+      "cells_only_in_retained": 0,
+      "revised_cells": 6
+     },
+     "2.6": {
+      "cells_only_in_fresh": 3,
+      "cells_only_in_retained": 0,
+      "revised_cells": 52
+     },
+     "3.1": {
+      "cells_only_in_fresh": 28,
+      "cells_only_in_retained": 23,
+      "revised_cells": 89
+     },
+     "3.10": {
+      "cells_only_in_fresh": 181,
+      "cells_only_in_retained": 180,
+      "revised_cells": 1272
+     },
+     "3.11": {
+      "cells_only_in_fresh": 31,
+      "cells_only_in_retained": 27,
+      "revised_cells": 107
+     },
+     "3.12": {
+      "cells_only_in_fresh": 216,
+      "cells_only_in_retained": 216,
+      "revised_cells": 1314
+     },
+     "3.13": {
+      "cells_only_in_fresh": 3,
+      "cells_only_in_retained": 0,
+      "revised_cells": 6
+     },
+     "3.2": {
+      "cells_only_in_fresh": 39,
+      "cells_only_in_retained": 39,
+      "revised_cells": 184
+     },
+     "3.3": {
+      "cells_only_in_fresh": 9,
+      "cells_only_in_retained": 0,
+      "revised_cells": 18
+     },
+     "3.4": {
+      "cells_only_in_fresh": 20,
+      "cells_only_in_retained": 0,
+      "revised_cells": 40
+     },
+     "3.5": {
+      "cells_only_in_fresh": 10,
+      "cells_only_in_retained": 0,
+      "revised_cells": 21
+     },
+     "3.6": {
+      "cells_only_in_fresh": 0,
+      "cells_only_in_retained": 0,
+      "revised_cells": 620
+     },
+     "3.7": {
+      "cells_only_in_fresh": 10,
+      "cells_only_in_retained": 0,
+      "revised_cells": 20
+     },
+     "3.8": {
+      "cells_only_in_fresh": 0,
+      "cells_only_in_retained": 0,
+      "revised_cells": 621
+     },
+     "3.9": {
+      "cells_only_in_fresh": 31,
+      "cells_only_in_retained": 27,
+      "revised_cells": 100
+     },
+     "4.1": {
+      "cells_only_in_fresh": 4,
+      "cells_only_in_retained": 0,
+      "revised_cells": 20
+     },
+     "4.10": {
+      "cells_only_in_fresh": 7,
+      "cells_only_in_retained": 0,
+      "revised_cells": 353
+     },
+     "4.12": {
+      "cells_only_in_fresh": 9,
+      "cells_only_in_retained": 0,
+      "revised_cells": 13
+     },
+     "4.2": {
+      "cells_only_in_fresh": 7,
+      "cells_only_in_retained": 0,
+      "revised_cells": 74
+     },
+     "4.3": {
+      "cells_only_in_fresh": 0,
+      "cells_only_in_retained": 0,
+      "revised_cells": 617
+     },
+     "4.4": {
+      "cells_only_in_fresh": 4,
+      "cells_only_in_retained": 0,
+      "revised_cells": 49
+     },
+     "4.5": {
+      "cells_only_in_fresh": 7,
+      "cells_only_in_retained": 0,
+      "revised_cells": 24
+     },
+     "4.6": {
+      "cells_only_in_fresh": 101,
+      "cells_only_in_retained": 76,
+      "revised_cells": 1682
+     },
+     "4.7": {
+      "cells_only_in_fresh": 7,
+      "cells_only_in_retained": 0,
+      "revised_cells": 365
+     },
+     "4.8": {
+      "cells_only_in_fresh": 0,
+      "cells_only_in_retained": 0,
+      "revised_cells": 128
+     },
+     "5.1": {
+      "cells_only_in_fresh": 124,
+      "cells_only_in_retained": 72,
+      "revised_cells": 639
+     },
+     "5.2": {
+      "cells_only_in_fresh": 128,
+      "cells_only_in_retained": 80,
+      "revised_cells": 607
+     },
+     "5.4": {
+      "cells_only_in_fresh": 282,
+      "cells_only_in_retained": 282,
+      "revised_cells": 1899
+     },
+     "6.1": {
+      "cells_only_in_fresh": 48,
+      "cells_only_in_retained": 43,
+      "revised_cells": 215
+     },
+     "6.2": {
+      "cells_only_in_fresh": 52,
+      "cells_only_in_retained": 43,
+      "revised_cells": 363
+     },
+     "6.3": {
+      "cells_only_in_fresh": 86,
+      "cells_only_in_retained": 40,
+      "revised_cells": 1105
+     },
+     "Information": {
+      "cells_only_in_fresh": 0,
+      "cells_only_in_retained": 0,
+      "revised_cells": 1
+     }
+    },
+    "cells_only_in_fresh": 1867,
+    "cells_only_in_retained": 1551,
+    "revised_cells_count": 14308,
+    "revised_cells_sample": [
+     {
+      "sheet": " Introduction",
+      "cell": "C41",
+      "old": "Nationality trends",
+      "new": "Nationality"
+     },
+     {
+      "sheet": " Introduction",
+      "cell": "C42",
+      "old": "Top 5 nationalities",
+      "new": "Nationality trends"
+     },
+     {
+      "sheet": " Introduction",
+      "cell": "C43",
+      "old": "Country of birth",
+      "new": "Top 5 nationalities"
+     },
+     {
+      "sheet": " Introduction",
+      "cell": "C44",
+      "old": "Top 5 countries of birth",
+      "new": "Country of birth"
+     },
+     {
+      "sheet": " Introduction",
+      "cell": "C45",
+      "old": "Year of entry to the UK",
+      "new": "Top 5 countries of birth"
+     }
+    ]
+   },
+   "builder_grep_basename": [
+    "builder/data_nationality.py:50"
+   ],
+   "builder_files_naming_source_id": [
+    "builder/data_nationality.py",
+    "builder/sources.py"
+   ]
+  },
+  {
+   "id": "sfc-terms",
+   "file": "sfc/skills-for-care-terms-and-conditions.html",
+   "url": "https://www.skillsforcare.org.uk/Privacy-and-legal/Terms-and-conditions.aspx",
+   "retained_bytes": 158503,
+   "fresh_bytes": 159963,
+   "last_modified": null,
+   "retained_at_utc": "2026-11-09T03:38:00Z",
+   "kind": "html",
+   "data_links_retained": 0,
+   "data_links_fresh": 0,
+   "data_links_removed": [],
+   "data_links_added": [],
+   "data_link_set_changed": false,
+   "visible_text_changed": true,
+   "text_fragments_removed_count": 1,
+   "text_fragments_added_count": 9,
+   "text_fragments_removed_sample": [
+    "Nurse leadership programme for internationally educated registered nurses"
+   ],
+   "text_fragments_added_sample": [
+    "Spotlight on digital",
+    "Learning disability and mental health",
+    "Learning disability and mental health",
+    "Transforming care",
+    "Good learning disability and autism training"
+   ]
+  },
+  {
+   "id": "ons-mye-uk-mid2025",
+   "file": "ons/mye-uk-mid2025.html",
+   "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/bulletins/annualmidyearpopulationestimates/mid2025",
+   "retained_bytes": 87552,
+   "fresh_bytes": 87552,
+   "last_modified": null,
+   "retained_at_utc": "2026-11-04T13:30:43Z",
+   "kind": "html",
+   "data_links_retained": 0,
+   "data_links_fresh": 0,
+   "data_links_removed": [],
+   "data_links_added": [],
+   "data_link_set_changed": false,
+   "visible_text_changed": false,
+   "text_fragments_removed_count": 0,
+   "text_fragments_added_count": 0,
+   "text_fragments_removed_sample": [],
+   "text_fragments_added_sample": []
+  },
+  {
+   "id": "boe-mortgage-rates",
+   "file": "boe/mortgage-rates-new-lending.csv",
+   "url": "https://www.bankofengland.co.uk/boeapps/iadb/fromshowcolumns.asp?csv.x=yes&Datefrom=01/Jan/2008&Dateto=now&SeriesCodes=CFMZ6JM,CFMZ6JO,CFMZ6JV,CFMZ6JX,CFMZ6K3&CSVF=TN&UsingCodes=Y&VPD=Y&VFD=N",
+   "retained_bytes": 4873,
+   "fresh_bytes": 4910,
+   "last_modified": null,
+   "retained_at_utc": "2026-11-04T13:30:12Z",
+   "kind": "csv",
+   "old_rows": 130,
+   "new_rows": 131,
+   "keyed_on": "first column",
+   "rows_only_in_retained_count": 0,
+   "rows_only_in_retained_sample": [],
+   "rows_only_in_fresh_count": 1,
+   "rows_only_in_fresh_sample": [
+    "31 Oct 2026"
+   ],
+   "revised_cells_count": 0,
+   "revised_cells_sample": [],
+   "builder_grep_basename": [
+    "builder/data_buyers.py:41"
+   ],
+   "builder_files_naming_source_id": [
+    "builder/data_buyers.py",
+    "builder/pages_life_extra.py",
+    "builder/sources.py"
+   ]
+  },
+  {
+   "id": "parl-hansard-1998-tuition-fees",
+   "file": "parl/hansard-1998-12-07-tuition-fees.html",
+   "url": "https://api.parliament.uk/historic-hansard/written-answers/1998/dec/07/tuition-fees",
+   "retained_bytes": 12666,
+   "fresh_bytes": 12666,
+   "last_modified": "Tue, 06 Mar 2018 14:48:01 GMT",
+   "retained_at_utc": "2026-11-04T13:48:01Z",
+   "kind": "html",
+   "data_links_retained": 0,
+   "data_links_fresh": 0,
+   "data_links_removed": [],
+   "data_links_added": [],
+   "data_link_set_changed": false,
+   "visible_text_changed": false,
+   "text_fragments_removed_count": 0,
+   "text_fragments_added_count": 0,
+   "text_fragments_removed_sample": [],
+   "text_fragments_added_sample": []
+  },
+  {
+   "id": "data-gov-life-tables-historic",
+   "file": "ons/life-tables-historic-dataset-page.html",
+   "url": "https://www.data.gov.uk/dataset/historic_and_projected_data_from_the_period_and_cohort_life_tables",
+   "retained_bytes": 19279,
+   "fresh_bytes": 19627,
+   "last_modified": null,
+   "retained_at_utc": "2026-11-04T15:48:39Z",
+   "kind": "html",
+   "data_links_retained": 0,
+   "data_links_fresh": 0,
+   "data_links_removed": [],
+   "data_links_added": [],
+   "data_link_set_changed": false,
+   "visible_text_changed": false,
+   "text_fragments_removed_count": 0,
+   "text_fragments_added_count": 0,
+   "text_fragments_removed_sample": [],
+   "text_fragments_added_sample": []
+  },
+  {
+   "id": "ons-life-tables-2024-related",
+   "file": "ons/life-tables-2024-related-data.html",
+   "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/lifeexpectancies/bulletins/pastandprojecteddatafromtheperiodandcohortlifetables/2024baseduk1981to2074/relateddata",
+   "retained_bytes": 67153,
+   "fresh_bytes": 67153,
+   "last_modified": "Sun, 06 Dec 2026 17:59:31 GMT",
+   "retained_at_utc": "2026-11-04T15:48:43Z",
+   "kind": "html",
+   "data_links_retained": 0,
+   "data_links_fresh": 0,
+   "data_links_removed": [],
+   "data_links_added": [],
+   "data_link_set_changed": false,
+   "visible_text_changed": false,
+   "text_fragments_removed_count": 0,
+   "text_fragments_added_count": 0,
+   "text_fragments_removed_sample": [],
+   "text_fragments_added_sample": []
+  },
+  {
+   "id": "ons-ashe-age-single-year-adhoc",
+   "file": "ons/ashe-adhoc-3671-page.html",
+   "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/earningsandworkinghours/adhocs/3671annualsurveyofhoursandearningsasheestimatesofmedianhourlypayexcludingovertimeforemployeejobsbysingleyearofemployeeageofthoseaged16to251997to2025",
+   "retained_bytes": 36536,
+   "fresh_bytes": 36536,
+   "last_modified": null,
+   "retained_at_utc": "2026-11-04T15:48:46Z",
+   "kind": "html",
+   "data_links_retained": 1,
+   "data_links_fresh": 1,
+   "data_links_removed": [],
+   "data_links_added": [],
+   "data_link_set_changed": false,
+   "visible_text_changed": false,
+   "text_fragments_removed_count": 0,
+   "text_fragments_added_count": 0,
+   "text_fragments_removed_sample": [],
+   "text_fragments_added_sample": []
+  },
+  {
+   "id": "boe-effective-rates-notes",
+   "file": "boe/iadb-CFMZ6JM-metadata.xml",
+   "url": "https://www.bankofengland.co.uk/boeapps/database/_iadb-fromshowcolumns.asp?CodeVer=new&xml.x=yes&Datefrom=01/Jan/2016&Dateto=31/Jan/2016&SeriesCodes=CFMZ6JM&VPD=N&VFD=N&Omit=-G",
+   "retained_bytes": 1639,
+   "fresh_bytes": 1639,
+   "last_modified": null,
+   "retained_at_utc": "2026-11-09T07:10:56Z",
+   "kind": "xml",
+   "lines_changed": [
+    {
+     "old": "<Cube  FIRST_OBS='2016-01-31' LAST_OBS='2026-09-30'/>",
+     "new": "<Cube  FIRST_OBS='2016-01-31' LAST_OBS='2026-10-31'/>"
+    }
+   ],
+   "line_count_changed": false,
+   "builder_grep_basename": [],
+   "builder_files_naming_source_id": [
+    "builder/pages_life_extra.py",
+    "builder/sources.py"
+   ]
+  },
+  {
+   "id": "hansard-ni-1992",
+   "file": "parl/hansard-national-insurance-1992-11-12.html",
+   "url": "https://api.parliament.uk/historic-hansard/written-answers/1992/nov/12/national-insurance",
+   "retained_bytes": 13942,
+   "fresh_bytes": 13942,
+   "last_modified": "Tue, 06 Mar 2018 14:12:06 GMT",
+   "retained_at_utc": "2026-11-10T00:10:26Z",
+   "kind": "html",
+   "data_links_retained": 0,
+   "data_links_fresh": 0,
+   "data_links_removed": [],
+   "data_links_added": [],
+   "data_link_set_changed": false,
+   "visible_text_changed": false,
+   "text_fragments_removed_count": 0,
+   "text_fragments_added_count": 0,
+   "text_fragments_removed_sample": [],
+   "text_fragments_added_sample": []
+  },
+  {
+   "id": "gov-employer-rates-2025",
+   "file": "gov/rates-and-thresholds-for-employers-2025-to-2026.html",
+   "url": "https://www.gov.uk/guidance/rates-and-thresholds-for-employers-2025-to-2026",
+   "retained_bytes": 159376,
+   "fresh_bytes": 159376,
+   "last_modified": null,
+   "retained_at_utc": "2026-11-10T00:10:29Z",
+   "kind": "html",
+   "data_links_retained": 0,
+   "data_links_fresh": 0,
+   "data_links_removed": [],
+   "data_links_added": [],
+   "data_link_set_changed": false,
+   "visible_text_changed": false,
+   "text_fragments_removed_count": 0,
+   "text_fragments_added_count": 0,
+   "text_fragments_removed_sample": [],
+   "text_fragments_added_sample": []
+  }
+ ],
+ "explainer_quotes": {
+  "quotes_checked": 95,
+  "missing_from_fresh_page": [
+   {
+    "source": "explain-ons-etb-latest",
+    "line": 216,
+    "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/bulletins/theeffectsoftaxesandbenefitsonhouseholdincome/latest",
+    "quote_start": "For retired households, 90.1% were net recipients, largely reflecting ",
+    "in_retained_page": true,
+    "in_fresh_page": false
+   },
+   {
+    "source": "explain-ons-etb-latest",
+    "line": 251,
+    "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/bulletins/theeffectsoftaxesandbenefitsonhouseholdincome/latest",
+    "quote_start": "Income tax thresholds in FYE 2024 remained at 2022 levels, creating fi",
+    "in_retained_page": true,
+    "in_fresh_page": false
+   },
+   {
+    "source": "explain-ons-etb-latest",
+    "line": 273,
+    "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/bulletins/theeffectsoftaxesandbenefitsonhouseholdincome/latest",
+    "quote_start": "The richest fifth of people's mean equivalised household income before",
+    "in_retained_page": true,
+    "in_fresh_page": false
+   },
+   {
+    "source": "explain-ons-lmo-latest",
+    "line": 297,
+    "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/latest",
+    "quote_start": "As part of work to address quality concerns with the LFS, response lev",
+    "in_retained_page": true,
+    "in_fresh_page": false
+   }
+  ]
+ },
+ "publisher_pages_opened": {
+  "ltim-latest": {
+   "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/internationalmigration/bulletins/longterminternationalmigrationprovisional/latest",
+   "status": 200,
+   "error": null,
+   "final_url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/internationalmigration/bulletins/longterminternationalmigrationprovisional/latest",
+   "fetched_at_utc": "2026-12-06T18:04:41Z",
+   "bytes": 127837,
+   "last_modified": null
+  },
+  "nhs-series": {
+   "url": "https://digital.nhs.uk/data-and-information/publications/statistical/nhs-workforce-statistics",
+   "status": 403,
+   "error": "HTTP 403 Forbidden",
+   "final_url": null,
+   "fetched_at_utc": "2026-12-06T18:04:56Z",
+   "bytes": null,
+   "last_modified": null
+  },
+  "dwp-2026": {
+   "url": "https://www.gov.uk/government/publications/benefit-expenditure-and-caseload-tables-2026",
+   "status": 200,
+   "error": null,
+   "final_url": "https://www.gov.uk/government/publications/benefit-expenditure-and-caseload-tables-2026",
+   "fetched_at_utc": "2026-12-06T18:04:56Z",
+   "bytes": 106280,
+   "last_modified": null
+  },
+  "dwp-coll": {
+   "url": "https://www.gov.uk/government/collections/benefit-expenditure-tables",
+   "status": 200,
+   "error": null,
+   "final_url": "https://www.gov.uk/government/collections/benefit-expenditure-and-caseload-tables",
+   "fetched_at_utc": "2026-12-06T18:04:57Z",
+   "bytes": 92515,
+   "last_modified": null
+  },
+  "ashe-latest": {
+   "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/earningsandworkinghours/bulletins/annualsurveyofhoursandearnings/latest",
+   "status": 200,
+   "error": null,
+   "final_url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/earningsandworkinghours/bulletins/annualsurveyofhoursandearnings/latest",
+   "fetched_at_utc": "2026-12-06T18:04:57Z",
+   "bytes": 96118,
+   "last_modified": null
+  },
+  "ashe-t1": {
+   "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/earningsandworkinghours/datasets/allemployeesashetable1",
+   "status": 200,
+   "error": null,
+   "final_url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/earningsandworkinghours/datasets/allemployeesashetable1",
+   "fetched_at_utc": "2026-12-06T18:04:59Z",
+   "bytes": 106810,
+   "last_modified": null
+  },
+  "obr-home": {
+   "url": "https://obr.uk/",
+   "status": 200,
+   "error": null,
+   "final_url": "https://obr.uk/",
+   "fetched_at_utc": "2026-12-06T18:04:59Z",
+   "bytes": 156450,
+   "last_modified": "Fri, 20 Nov 2026 09:31:25 GMT"
+  },
+  "obr-efo": {
+   "url": "https://obr.uk/efo/",
+   "status": 200,
+   "error": null,
+   "final_url": "https://obr.uk/efo/economic-and-fiscal-outlook-march-2026/",
+   "fetched_at_utc": "2026-12-06T18:05:00Z",
+   "bytes": 626713,
+   "last_modified": "Tue, 15 Sep 2026 17:14:44 GMT"
+  },
+  "ukpop": {
+   "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/timeseries/ukpop/pop",
+   "status": 200,
+   "error": null,
+   "final_url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/timeseries/ukpop/pop",
+   "fetched_at_utc": "2026-12-06T18:05:00Z",
+   "bytes": 69820,
+   "last_modified": null
+  },
+  "ehs-coll": {
+   "url": "https://www.gov.uk/government/collections/english-housing-survey",
+   "status": 200,
+   "error": null,
+   "final_url": "https://www.gov.uk/government/collections/english-housing-survey",
+   "fetched_at_utc": "2026-12-06T18:05:01Z",
+   "bytes": 252693,
+   "last_modified": null
+  },
+  "nato": {
+   "url": "https://www.nato.int/cps/en/natohq/topics_49198.htm",
+   "status": 200,
+   "error": null,
+   "final_url": "https://www.nato.int/en/what-we-do/introduction-to-nato/defence-expenditures-and-natos-5-commitment",
+   "fetched_at_utc": "2026-12-06T18:05:01Z",
+   "bytes": 363568,
+   "last_modified": null
+  },
+  "etb-latest": {
+   "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/bulletins/theeffectsoftaxesandbenefitsonhouseholdincome/latest",
+   "status": 200,
+   "error": null,
+   "final_url": "https://www.ons.gov.uk/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/bulletins/theeffectsoftaxesandbenefitsonhouseholdincome/latest",
+   "fetched_at_utc": "2026-12-06T18:05:01Z",
+   "bytes": 70809,
+   "last_modified": null
+  },
+  "sfc-data": {
+   "url": "https://www.skillsforcare.org.uk/Adult-Social-Care-Workforce-Data/Workforce-intelligence/publications/Workforce-estimates.aspx",
+   "status": 404,
+   "error": "HTTP 404 Not Found",
+   "final_url": null,
+   "fetched_at_utc": "2026-12-06T18:05:18Z",
+   "bytes": null,
+   "last_modified": null
+  }
+ }
+}
