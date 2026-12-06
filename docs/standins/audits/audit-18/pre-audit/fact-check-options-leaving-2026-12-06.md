@@ -1,6 +1,6 @@
 # Pre-audit fact check: economy-options.html and leaving-uk.html
 
-**Answer: no. Both pages carry a Material item on frozen candidate `190fd46`, so neither should go into audit 18 as it stands.**  
+**Answer: both pages carry a Material item on frozen candidate `190fd46`, so neither can go into audit 18 as it stands.**  
 economy-options.html, 37 rows: 23 Supported, 12 Minor, 2 Material, 0 Unverifiable. leaving-uk.html, 40 rows: 34 Supported, 2 Minor, 4 Material (one underlying issue), 0 Unverifiable.  
 Material 1 (economy-options, row 18): the page says moving to earnings uprating "would save about £16 billion a year", but the IFS's £16 billion is what the triple lock has already added since 2010, not a saving available from a switch now (the IFS gives about £0.6 billion a year by 2029-30 and about £20 billion a year by 2050).  
 Material 2 (economy-options, row 30): the grid option turns £58 billion into "1.9% of GDP by 2035", but the plan's own report says £58 billion is a ten-year cumulative total and puts the 2035 annual figure at £6.7 to £7.5 billion.  
@@ -10,7 +10,7 @@ The audit-17 reversed direction on the triple lock is fixed; the sign of every s
 ## Status of this document
 
 - Audited source: frozen candidate C = `190fd460b8a8cd6ee8cf1c07db8f6e3924934ba8`. The live `https://unpoliticalaf.vercel.app/build.json` reported that commit when this check started and again when the mechanical check ran.
-- Written 2026-12-06 18:10 UTC. Every source was opened between 17:54 and 18:10 UTC on 6 December 2026.
+- Written 2026-12-06 18:11 UTC. Every source was opened between 17:54 and 18:11 UTC on 6 December 2026.
 - This is an informal pre-audit by one Claude session. It claims no score and is not formal audit-18 evidence. Nothing on the site, or in `builder/`, `scripts/`, `tests/` or `data/`, was changed, and nothing found here was fixed.
 - The rows are also in `fact-check-options-leaving-2026-12-06.json` beside this file, with the same numbering.
 - Verdicts: Supported; Minor (rounding, false precision, wording, label, or a link that does not carry a fact which is supported elsewhere); Material (wrong number, reversed direction, wrong period, population or unit, quote or attribution not in the source, or a fact overtaken so the statement is now false); Unverifiable.
@@ -26,7 +26,7 @@ The audit-17 reversed direction on the triple lock is fixed; the sign of every s
 
 - Each `source_http_status` is the status of a direct `curl` GET tonight with a browser User-Agent.
 - Two publishers answered scripts with 403 (a Cloudflare challenge page): the OECD web chapter and the IFS article. Both links are alive. Their text was read through the sprint's reader proxy (`zread`). The reader dropped the body of OECD Table 1.1, so the table cells were read in the OECD's own PDF edition of the same survey (HTTP 200); those rows give the PDF as `source_url`.
-- Where a fact was settled by a document the page does not link (the Resolution Foundation report PDF, the grid plan's Economic Impact Report, the ONS November 2026 workbook and bulletin), that document is the row's `source_url` and the note says so.
+- Where a fact was settled by a document the page does not link (the Resolution Foundation report PDF, the grid plan's Economic Impact Report, the ONS November 2026 workbook and bulletin), that document is the row's `source_url` (rows 25, 30, 31, 39 to 41, 47, 48 and 72).
 - Retained copies: the three publications behind leaving-uk.html were compared with `data/fetched/explain/ons-ltim-yearending-dec-2025.html`, `ons-uk-emigration-explained-2026.html` and `hmrc-nondom-commentary-2025.html`. All 21 quoted passages are word for word in both the live page and the retained copy. The HMRC page text is identical. The ONS article differs only in chart embed ids. The ONS bulletin differs in chart embed ids and one banner: the retained copy says "This is the latest release" and the live page says "This is not the latest release".
 
 ## The table
