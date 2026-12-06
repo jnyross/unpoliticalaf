@@ -1,0 +1,772 @@
+[
+ {
+  "n": 1,
+  "page": "economy-options.html",
+  "page_quote": "Ways to improve the UK economy: ten options",
+  "source_url": "https://unpoliticalaf.vercel.app/economy-options.html",
+  "source_http_status": 200,
+  "source_quote": "Planning reform, full expensing and access to finance … Net migration higher than the OBR's baseline … Getting people on long-term sick leave back into work … Ambitious alignment of rules with the EU (regulatory alignment) … Lower trade barriers and more research and development support … More childcare that brings mothers back into work … Reforming the state pension triple lock to earnings uprating … Replacing council tax and stamp duty with a revenue-neutral property levy … Abolishing stamp duty on main homes (not revenue-neutral) … Reviewing tax reliefs … Faster electricity grid connection and energy reform",
+  "verdict": "Minor",
+  "note": "The title and h1 say ten; the page lists 11 option headings (6 ranked, 4 budget, 1 unranked). Audit-17 finding m1 (first part) is still present on the live page."
+ },
+ {
+  "n": 2,
+  "page": "economy-options.html",
+  "page_quote": "the largest ten-year gain comes from planning reform, extension of full expensing and access to finance",
+  "source_url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/07/oecd-economic-surveys-united-kingdom-2026_c652da94/aa997c6e-en.pdf",
+  "source_http_status": 200,
+  "source_quote": "Capital deepening: planning reform, extension of full expensing, access to finance (3) +2.1 +4.4",
+  "verdict": "Supported",
+  "note": "The page links the OECD web chapter (403 to curl; the reader proxy returned its prose but dropped the table body), so the table cells were read in the OECD's own PDF edition of the same survey, page 20, HTTP 200. +2.1 is the largest of the three 10-year rows (+0.5, +1.4, +2.1). Table subtitle: 'Relative to baseline level of potential GDP, %'."
+ },
+ {
+  "n": 3,
+  "page": "economy-options.html",
+  "page_quote": "The OECD measures each of its effects as a percentage of baseline potential GDP.",
+  "source_url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/07/oecd-economic-surveys-united-kingdom-2026_c652da94/aa997c6e-en.pdf",
+  "source_http_status": 200,
+  "source_quote": "Table 1.1. Estimated GDP impact of selected structural reforms Relative to baseline level of potential GDP, %",
+  "verdict": "Supported",
+  "note": "The page links the OECD web chapter (403 to curl; the reader proxy returned its prose but dropped the table body), so the table cells were read in the OECD's own PDF edition of the same survey, page 20, HTTP 200."
+ },
+ {
+  "n": 4,
+  "page": "economy-options.html",
+  "page_quote": "Its full package, combining the reform groups in Table 1.1, gives +4.0% of potential GDP after 10 years and +7.7% after 25 years.",
+  "source_url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/07/oecd-economic-surveys-united-kingdom-2026_c652da94/aa997c6e-en.pdf",
+  "source_http_status": 200,
+  "source_quote": "Total estimated impact on GDP +4.0 +7.7",
+  "verdict": "Supported",
+  "note": "The page links the OECD web chapter (403 to curl; the reader proxy returned its prose but dropped the table body), so the table cells were read in the OECD's own PDF edition of the same survey, page 20, HTTP 200. The web chapter's prose agrees: 'could raise the level of potential GDP by about 4% within a decade (Table 1.1)'."
+ },
+ {
+  "n": 5,
+  "page": "economy-options.html",
+  "page_quote": "These are simulations using the OECD Long-Term Model, with many assumptions and uncertainties, not observed gains or extra growth each year. Only some reforms are covered.",
+  "source_url": "https://www.oecd.org/en/publications/oecd-economic-surveys-united-kingdom-2026_aa997c6e-en/full-report/strengthening-growth-while-ensuring-fiscal-sustainability_81c7c25f.html",
+  "source_http_status": 403,
+  "source_quote": "Note: Quantification of structural reforms based on simulations using the OECD Long-Term Model and using cross-country econometric estimates of the relationship between policy indicators and trend labour efficiency, capital deepening and employment rates. Many assumptions and uncertainties underlie these estimates. Only some of the reform recommendations are covered.",
+  "verdict": "Supported",
+  "note": "Direct curl and WebFetch both returned 403 (a Cloudflare 'Just a moment...' challenge page), so the link is alive but blocks scripted clients; the text quoted here was read tonight through the sprint's reader proxy (zread), which returned the full article. Same note appears under Table 1.1 in the PDF edition (HTTP 200). Reader gave the chapter's publication date as 15 July 2026, matching '(2026)'."
+ },
+ {
+  "n": 6,
+  "page": "economy-options.html",
+  "page_quote": "Six options are ranked on one measure: the effect on the level of GDP after about ten years, as a percentage of GDP.",
+  "source_url": "https://unpoliticalaf.vercel.app/economy-options.html",
+  "source_http_status": 200,
+  "source_quote": "Ranked: the GDP level after about ten years Planning reform, full expensing and access to finance",
+  "verdict": "Supported",
+  "note": "Count checked against the page itself: six h3 headings sit under 'Ranked'. Order is descending on the stated figures (2.1, 1.5, 1.4, 0.6, 0.5, 0.1). Two of the six are not ten-year figures (OBR 2028-29; CBI per 100,000 mothers); the page says so on each."
+ },
+ {
+  "n": 7,
+  "page": "economy-options.html",
+  "page_quote": "+2.1% of potential GDP after 10 years; +4.4% after 25 years.",
+  "source_url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/07/oecd-economic-surveys-united-kingdom-2026_c652da94/aa997c6e-en.pdf",
+  "source_http_status": 200,
+  "source_quote": "Capital deepening: planning reform, extension of full expensing, access to finance (3) +2.1 +4.4",
+  "verdict": "Supported",
+  "note": "The page links the OECD web chapter (403 to curl; the reader proxy returned its prose but dropped the table body), so the table cells were read in the OECD's own PDF edition of the same survey, page 20, HTTP 200. The page's 'Wording in the source' matches the row label word for word apart from the footnote marker."
+ },
+ {
+  "n": 8,
+  "page": "economy-options.html",
+  "page_quote": "+1.5% of GDP by 2028-29, with the same productivity as current residents.",
+  "source_url": "https://obr.uk/box/net-migration-forecast-and-its-impact-on-the-economy/",
+  "source_http_status": 200,
+  "source_quote": "The blue bars assume the additional migrants have the same productivity per hour worked as the existing population. … Based on these assumptions, GDP is 1.5 per cent higher in 2028-29, but GDP per person is largely unchanged.",
+  "verdict": "Supported",
+  "note": "Sign (higher), baseline (OBR central forecast) and year (2028-29) all match. The OBR also assumes the same participation rate, which the page does not mention. The page's 'Wording in the source: GDP 1.5 per cent higher in 2028-29' drops the word 'is' but is otherwise the source's wording."
+ },
+ {
+  "n": 9,
+  "page": "economy-options.html",
+  "page_quote": "Net migration higher than the OBR's baseline",
+  "source_url": "https://obr.uk/box/net-migration-forecast-and-its-impact-on-the-economy/",
+  "source_http_status": 200,
+  "source_quote": "we explore two alternative scenarios where net migration is 200,000 higher or lower in the medium term and the total population in 2028-29 is one million higher or lower than in our central forecast … This box was originally published in Economic and fiscal outlook – March 2024",
+  "verdict": "Minor",
+  "note": "Label: the page never says how much higher (200,000 a year; one million more people by 2028-29) or that the baseline is the OBR's March 2024 forecast, which later forecasts have replaced. The +1.5% cannot be interpreted without the scenario size. Not an error in the number."
+ },
+ {
+  "n": 10,
+  "page": "economy-options.html",
+  "page_quote": "Low: a horizon mismatch, and the per-person effect is zero.",
+  "source_url": "https://obr.uk/box/net-migration-forecast-and-its-impact-on-the-economy/",
+  "source_http_status": 200,
+  "source_quote": "GDP is 1.5 per cent higher in 2028-29, but GDP per person is largely unchanged. … GDP per person is then 0.4 per cent below our central forecast. … raises GDP per person 0.8 per cent above our forecast.",
+  "verdict": "Minor",
+  "note": "The OBR says 'largely unchanged', not zero, and gives a range from -0.4% to +0.8% under other assumptions. The same option's 'Per person' line says 'Largely unchanged', so the page contradicts itself. Audit-17 finding m10 is still present."
+ },
+ {
+  "n": 11,
+  "page": "economy-options.html",
+  "page_quote": "The 2028-29 level is treated as the 10-year level. That is an assumption: the horizon is about four years, and the effect is a larger population, not more output per person.",
+  "source_url": "https://obr.uk/box/net-migration-forecast-and-its-impact-on-the-economy/",
+  "source_http_status": 200,
+  "source_quote": "This means we now expect net migration to average around 350,000 a year over the forecast period, up from 290,000 in our November forecast. Cumulatively, this adds a further 350,000 people (around 300,000 adults) to the UK population over the next five years.",
+  "verdict": "Supported",
+  "note": "The OBR calls it a five-year forecast; from March 2024 to the start of 2028-29 is four years, so 'about four years' is fair. The page states the assumption openly."
+ },
+ {
+  "n": 12,
+  "page": "economy-options.html",
+  "page_quote": "Getting people on long-term sick leave back into work",
+  "source_url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/07/oecd-economic-surveys-united-kingdom-2026_c652da94/aa997c6e-en.pdf",
+  "source_http_status": 200,
+  "source_quote": "Labour utilisation: activation of the long-term sick (2) +1.4 +1.6",
+  "verdict": "Minor",
+  "note": "The page links the OECD web chapter (403 to curl; the reader proxy returned its prose but dropped the table body), so the table cells were read in the OECD's own PDF edition of the same survey, page 20, HTTP 200. Label: the OECD row is about the long-term sick, who are mostly out of the labour force; 'on long-term sick leave' implies people who have a job to return to. The figures quoted under the heading (+1.4% after 10 years, +1.6% after 25) match the table exactly and the 'Wording in the source' line is word for word."
+ },
+ {
+  "n": 13,
+  "page": "economy-options.html",
+  "page_quote": "+0.6% of GDP by 2035, roughly ten years on.",
+  "source_url": "https://www.resolutionfoundation.org/app/uploads/2024/09/Growth-Mindset.pdf",
+  "source_http_status": 200,
+  "source_quote": "We estimate that, if the UK were to negotiate an ambitious regulatory alignment, it could add 0.6 per cent to GDP by 2035, a small but meaningful boost to annual growth.",
+  "verdict": "Supported",
+  "note": "Cover date September 2024, matching '(2024)'. The phrase 'ambitious regulatory alignment' is word for word. The report adds 'This estimate carries significant uncertainty (both on the upside and downside)'."
+ },
+ {
+  "n": 14,
+  "page": "economy-options.html",
+  "page_quote": "+0.5% of potential GDP after 10 years; +1.7% after 25 years.",
+  "source_url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/07/oecd-economic-surveys-united-kingdom-2026_c652da94/aa997c6e-en.pdf",
+  "source_http_status": 200,
+  "source_quote": "Productivity: reduction in trade barriers (1), improved R&D support (2) +0.5 +1.7",
+  "verdict": "Supported",
+  "note": "The page links the OECD web chapter (403 to curl; the reader proxy returned its prose but dropped the table body), so the table cells were read in the OECD's own PDF edition of the same survey, page 20, HTTP 200. 'Wording in the source' matches the row label apart from the footnote markers."
+ },
+ {
+  "n": 15,
+  "page": "economy-options.html",
+  "page_quote": "Up to about 0.1% of GDP for every 100,000 mothers who return to work.",
+  "source_url": "https://www.cbi.org.uk/media/iqzlrkfd/childcare-gdp-static-dynamic-estimates.pdf",
+  "source_http_status": 200,
+  "source_quote": "for every 10,000 mothers that return to work on their desired hours (see methodology for definition) of work from sufficient provision of childcare, the UK economy would experience an expected GDP uplift of £290 million - equivalent to 0.01% of GDP.",
+  "verdict": "Supported",
+  "note": "0.01% per 10,000 times 10 is 0.1% per 100,000. The CBI's own table gives +0.09% of GDP for 60,000 mothers (about 0.15% per 100,000 on its 2019 base); the page's 0.1% uses its stated £3 trillion assumption. Both round to 'about 0.1%'."
+ },
+ {
+  "n": 16,
+  "page": "economy-options.html",
+  "page_quote": "up to £290 million of GDP for every 10,000 mothers.",
+  "source_url": "https://www.cbi.org.uk/media/iqzlrkfd/childcare-gdp-static-dynamic-estimates.pdf",
+  "source_http_status": 200,
+  "source_quote": "CBI analysis suggests that the UK’s GDP could be increased by up to £290 million for every 10,000 mothers that return to employment on their desired hours. … These figures are based on analysis incorporating a disaggregated GVA proxy accounting for male/female age bracket full-time/part-time median salaries conducted in March 2023.",
+  "verdict": "Minor",
+  "note": "Label: this is shown as 'Wording in the source' but it is a paraphrase, not the source's words. The page also says 'year not stated in the excerpt'; the document dates its analysis to March 2023. The figure itself is right, and the document is headed 'Draft analysis' as the page says."
+ },
+ {
+  "n": 17,
+  "page": "economy-options.html",
+  "page_quote": "£290 million ÷ GDP of about £3 trillion ≈ 0.01% per 10,000 mothers; × 10 for 100,000.",
+  "source_url": "https://www.cbi.org.uk/media/iqzlrkfd/childcare-gdp-static-dynamic-estimates.pdf",
+  "source_http_status": 200,
+  "source_quote": "the UK economy would experience an expected GDP uplift of £290 million - equivalent to 0.01% of GDP.",
+  "verdict": "Supported",
+  "note": "Arithmetic: 0.29 / 3,000 = 0.0097%. Agrees with the CBI's own percentage."
+ },
+ {
+  "n": 18,
+  "page": "economy-options.html",
+  "page_quote": "Moving to earnings uprating would save about £16 billion a year compared with keeping the triple lock, about 0.5% of GDP a year.",
+  "source_url": "https://ifs.org.uk/articles/what-do-you-need-know-about-triple-lock",
+  "source_http_status": 403,
+  "source_quote": "Indeed, spending on the state pension is now £16 billion per year higher than it would have been in absence of the triple lock. … The triple lock has increased annual spending on the state pension by around £16 billion, compared with uprating in line with average earnings growth since 2010. … If these forecasts were borne out, the triple lock would push up state pension spending by a further £600 million per year by 2029–30.",
+  "verdict": "Material",
+  "note": "Direct curl and WebFetch both returned 403 (a Cloudflare 'Just a moment...' challenge page), so the link is alive but blocks scripted clients; the text quoted here was read tonight through the sprint's reader proxy (zread), which returned the full article. Sign is right (the triple lock costs more than earnings uprating) but the baseline and period are wrong. The IFS's £16 billion is backward-looking: what the triple lock has already added to 2026-27 spending compared with earnings uprating since 2010. It is not what moving to earnings uprating now would save, because the higher pension level is already locked in. The IFS's forward figures for a switch are about £0.6 billion a year by 2029-30 and about £20 billion a year by 2050. The page's 'Conversion' line (£16 billion ÷ £3 trillion ≈ 0.5%) and 'The saving ignores any change in behaviour' carry the same mistake. This wording was the audit-17 fix for M1: it cured the reversed direction and introduced a wrong baseline. IFS article dated 9 September 2026."
+ },
+ {
+  "n": 19,
+  "page": "economy-options.html",
+  "page_quote": "Keeping the triple lock to 2050 would cost about £20 billion a year in expectation (range £5 to £40 billion).",
+  "source_url": "https://ifs.org.uk/articles/what-do-you-need-know-about-triple-lock",
+  "source_http_status": 403,
+  "source_quote": "keeping the triple lock until 2050 would cost around £20 billion per year in expectation, in practice this figure could reasonably be anywhere between £5 billion and £40 billion per year. … We estimate that by 2050 keeping the triple lock would, in expectation, cost around £20 billion per year in today’s terms.",
+  "verdict": "Supported",
+  "note": "Direct curl and WebFetch both returned 403 (a Cloudflare 'Just a moment...' challenge page), so the link is alive but blocks scripted clients; the text quoted here was read tonight through the sprint's reader proxy (zread), which returned the full article. Sign: cost. Baseline: uprating in line with average earnings (the section opens 'compared with a baseline of increases in line with average earnings'). Year: the annual cost reached by 2050, in today's terms. The page omits 'by 2050 in today's terms', so it could be read as £20 billion in every year to 2050; wording follows the IFS body text."
+ },
+ {
+  "n": 20,
+  "page": "economy-options.html",
+  "page_quote": "No GDP effect.",
+  "source_url": "https://ifs.org.uk/articles/what-do-you-need-know-about-triple-lock",
+  "source_http_status": 403,
+  "source_quote": "The cost depends on exactly how earnings and inflation change over time.",
+  "verdict": "Minor",
+  "note": "Direct curl and WebFetch both returned 403 (a Cloudflare 'Just a moment...' challenge page), so the link is alive but blocks scripted clients; the text quoted here was read tonight through the sprint's reader proxy (zread), which returned the full article. Wording: the IFS article gives no GDP estimate at all, in either direction. 'No GDP effect' reads as a finding; the other budget options say 'Not quantified' or 'Not estimated', which is what this source supports. The quoted sentence is only the nearest passage; the point is an absence, checked by reading the whole article."
+ },
+ {
+  "n": 21,
+  "page": "economy-options.html",
+  "page_quote": "About 0% of GDP: the levy is designed to raise the same revenue as the two taxes it replaces.",
+  "source_url": "https://www.resolutionfoundation.org/press-releases/broken-housing-taxes-mean-londoners-are-under-paying-by-3-1-billion-with-the-rest-of-england-over-paying-in-return/",
+  "source_http_status": 200,
+  "source_quote": "A revenue-neutral reform could be achieved via a levy equivalent to 0.7 per cent of a property’s value, including a rebate scheme for those on low-incomes, and a deferral scheme for those with high housing wealth but low income.",
+  "verdict": "Supported",
+  "note": "Baseline: current Council Tax plus main-rate residential Stamp Duty. The proposal covers England only ('Council Tax and the main rate of residential Stamp Duty in England'); the page does not say so. Press release dated 24 September 2026."
+ },
+ {
+  "n": 22,
+  "page": "economy-options.html",
+  "page_quote": "The source says the current stamp duty stops about 100,000 house purchases a year, which it argues holds back growth, but it gives no GDP figure.",
+  "source_url": "https://www.resolutionfoundation.org/press-releases/broken-housing-taxes-mean-londoners-are-under-paying-by-3-1-billion-with-the-rest-of-england-over-paying-in-return/",
+  "source_http_status": 200,
+  "source_quote": "The authors add that Stamp Duty also prevents around 100,000 house purchases every year. This impedes economic growth by restricting beneficial house moves, from downsizing to a smaller property to moving to a new area in search of work.",
+  "verdict": "Supported",
+  "note": "No GDP figure in the press release, as the page says."
+ },
+ {
+  "n": 23,
+  "page": "economy-options.html",
+  "page_quote": "a levy of 0.7% of a property's value, with rebates for low-income households.",
+  "source_url": "https://www.resolutionfoundation.org/press-releases/broken-housing-taxes-mean-londoners-are-under-paying-by-3-1-billion-with-the-rest-of-england-over-paying-in-return/",
+  "source_http_status": 200,
+  "source_quote": "a levy equivalent to 0.7 per cent of a property’s value, including a rebate scheme for those on low-incomes",
+  "verdict": "Supported",
+  "note": ""
+ },
+ {
+  "n": 24,
+  "page": "economy-options.html",
+  "page_quote": "Costs about 0.5% of GDP a year: the Resolution Foundation puts the revenue loss at £15 billion.",
+  "source_url": "https://www.resolutionfoundation.org/press-releases/broken-housing-taxes-mean-londoners-are-under-paying-by-3-1-billion-with-the-rest-of-england-over-paying-in-return/",
+  "source_http_status": 200,
+  "source_quote": "Simply announcing that Stamp Duty will be abolished would gum up the housing market, deliver a huge, undeserved windfall for existing homeowners, and blow a £15 billion hole in the public finances.",
+  "verdict": "Supported",
+  "note": "Sign: a cost (lost revenue). Baseline: current policy. The press release gives no year for the £15 billion; see the next row for the year."
+ },
+ {
+  "n": 25,
+  "page": "economy-options.html",
+  "page_quote": "£15 billion ÷ GDP of about £3 trillion ≈ 0.5% of GDP a year.",
+  "source_url": "https://www.resolutionfoundation.org/app/uploads/2026/09/home-economics.pdf",
+  "source_http_status": 200,
+  "source_quote": "On current forecasts, the OBR projects the main rate of Stamp Duty on residential property will bring in around £15 billion in 2030-31.",
+  "verdict": "Minor",
+  "note": "Period: the £15 billion is a forecast for 2030-31 (and for England: 'By 2030-31, England is set to raise … a further £15 billion through the main rate of residential Stamp Duty'). The page gives no year and divides a 2030-31 revenue figure by a present-day GDP round number. Arithmetic on the page's own inputs is right (15 / 3,000 = 0.5%). The report PDF is not linked from the page; only the press release is."
+ },
+ {
+  "n": 26,
+  "page": "economy-options.html",
+  "page_quote": "Illustration only: the reliefs cost £207 billion in 2023-24, about 7.6% of GDP.",
+  "source_url": "https://www.taxexpenditures.org/2025/12/15/tax-expenditures-in-the-united-kingdom-an-international-perspective/",
+  "source_http_status": 200,
+  "source_quote": "The headline cost is based on adding up just 107 of these non-structural reliefs. Even without being comprehensive, revenues foregone were estimated at GBP 207 billion, equivalent to around 7.6% of GDP in 2023-24.",
+  "verdict": "Supported",
+  "note": "Dated December 15, 2025, matching '(2025)'. The £207 billion is the sum of 107 costed non-structural reliefs, not all reliefs; the page says 'the reliefs'."
+ },
+ {
+  "n": 27,
+  "page": "economy-options.html",
+  "page_quote": "Recovering 10% of that cost would be about 0.8% of GDP a year before any change in behaviour.",
+  "source_url": "https://www.taxexpenditures.org/2025/12/15/tax-expenditures-in-the-united-kingdom-an-international-perspective/",
+  "source_http_status": 200,
+  "source_quote": "revenues foregone were estimated at GBP 207 billion, equivalent to around 7.6% of GDP in 2023-24",
+  "verdict": "Supported",
+  "note": "Sign: a saving (revenue recovered). Baseline: 2023-24 cost of the 107 costed reliefs. Arithmetic: 7.6% × 10% = 0.76%, shown as 0.8%. The page labels it an illustration, not an estimate."
+ },
+ {
+  "n": 28,
+  "page": "economy-options.html",
+  "page_quote": "Tax Expenditures in the United Kingdom: an International Perspective (2025); OECD Economic Surveys: United Kingdom 2026.",
+  "source_url": "https://www.oecd.org/en/publications/oecd-economic-surveys-united-kingdom-2026_aa997c6e-en/full-report/strengthening-growth-while-ensuring-fiscal-sustainability_81c7c25f.html",
+  "source_http_status": 403,
+  "source_quote": "In its 2026 report, HM Revenue & Customs listed close to 300 non-structural tax reliefs, accounting for about 7% of GDP (HMRC, 2026).",
+  "verdict": "Supported",
+  "note": "Direct curl and WebFetch both returned 403 (a Cloudflare 'Just a moment...' challenge page), so the link is alive but blocks scripted clients; the text quoted here was read tonight through the sprint's reader proxy (zread), which returned the full article. The OECD's 'about 7% of GDP' is consistent with the 7.6% from the first source. The OECD gives no yield from reform, as the page's confidence line says."
+ },
+ {
+  "n": 29,
+  "page": "economy-options.html",
+  "page_quote": "The ENA and BEAMA plan (October 2026) says £181 billion of electricity network investment could add £58 billion of gross value added to the UK economy by 2035, with 210,000 jobs.",
+  "source_url": "https://www.edie.net/electricity-network-investment-could-unlock-58bn-for-uk-economy-industry-plan-finds/",
+  "source_http_status": 200,
+  "source_quote": "The report identifies £181bn in planned regulated electricity network investment by 2035. … According to the report, this investment could add £58bn in terms of the gross value added (GVA) to the UK economy.",
+  "verdict": "Minor",
+  "note": "The £181 billion, £58 billion, 2035 and the October 2026 date (article published 20th October 2026) are in the edie article. '210,000 jobs' is not anywhere in the edie article the page cites; it is on the plan's own site, https://networksgrowthplan.com/reports (HTTP 200): '210,000 jobs supported in 2035, adding £58bn of gross value added to the UK economy.' Fact supported, cited link does not carry it."
+ },
+ {
+  "n": 30,
+  "page": "economy-options.html",
+  "page_quote": "Conversion: £58 billion ÷ GDP of about £3 trillion ≈ 1.9% of GDP by 2035.",
+  "source_url": "https://networksgrowthplan.com/assets/files/ensgp-economic-impact-report.pdf",
+  "source_http_status": 200,
+  "source_quote": "this expenditure is estimated to support around £58.1 billion of cumulative UK GVA (2026 prices, net present value, discounted at 3.5%) … between £6.7 billion and £7.5 billion of annual GVA in 2035. … These annual GVA estimates should not be compared directly with the £58.1 billion headline figure, as the latter represents the cumulative net present value of GVA supported over the entire 2026-2035 investment period, rather than economic activity in a single year.",
+  "verdict": "Material",
+  "note": "Wrong period and unit. The £58 billion is a ten-year cumulative total (2026 to 2035, net present value); the page divides it by one year's GDP and presents the result as a share of GDP 'by 2035'. The plan's own annual figure for 2035 is £6.7 to £7.5 billion, about 0.2% of the page's £3 trillion, so 1.9% overstates the yearly level roughly eightfold. Mitigation: this is the page's own conversion, the option is unranked, and the page says it is not comparable. The cited edie article does not say the figure is cumulative; the plan's Economic Impact Report (linked from the plan's site, not from the page) does."
+ },
+ {
+  "n": 31,
+  "page": "economy-options.html",
+  "page_quote": "That is gross output from the investment and does not net off what would happen without it, and the plan is written by the industries that would be paid for the work.",
+  "source_url": "https://networksgrowthplan.com/assets/files/ensgp-economic-impact-report.pdf",
+  "source_http_status": 200,
+  "source_quote": "These are jobs and GVA supported, not net additional employment or GDP.",
+  "verdict": "Supported",
+  "note": "edie says the same in other words: 'The plan counts direct GVA and excludes indirect GVA'. 'Gross output' is loose for gross value added but the meaning (not net of displacement) is right. ENA represents network operators and BEAMA manufacturers."
+ },
+ {
+  "n": 32,
+  "page": "economy-options.html",
+  "page_quote": "The OECD survey recommends faster grid connection reform but gives no quantified effect.",
+  "source_url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/07/oecd-economic-surveys-united-kingdom-2026_c652da94/aa997c6e-en.pdf",
+  "source_http_status": 200,
+  "source_quote": "Swiftly implement grid connection reform and link connection permissions to",
+  "verdict": "Supported",
+  "note": "From the survey's recommendations table in the PDF edition (HTTP 200); the sentence ends 'progress in delivery milestones.' on the next line of the two-column layout. Table 1.1 has no grid row, so no quantified effect is given."
+ },
+ {
+  "n": 33,
+  "page": "economy-options.html",
+  "page_quote": "Net migration ranks high on total GDP, but the OBR's own figure gives no change in GDP per person. A ranking by GDP per person would put it last.",
+  "source_url": "https://obr.uk/box/net-migration-forecast-and-its-impact-on-the-economy/",
+  "source_http_status": 200,
+  "source_quote": "Based on these assumptions, GDP is 1.5 per cent higher in 2028-29, but GDP per person is largely unchanged.",
+  "verdict": "Minor",
+  "note": "'Largely unchanged' is restated as 'no change'. 'Would put it last' has no support: every other ranked option says 'Per person: Not given', so no per-person ranking can be made. Audit-17 finding m10 is still present."
+ },
+ {
+  "n": 34,
+  "page": "economy-options.html",
+  "page_quote": "OBR, Fiscal risks and sustainability, July 2023",
+  "source_url": "https://obr.uk/docs/dlm_uploads/Fiscal_risks_and_sustainability_report_July_2023.pdf",
+  "source_http_status": 200,
+  "source_quote": "Office for Budget Responsibility: Fiscal risks and sustainability",
+  "verdict": "Minor",
+  "note": "Link works and the title and date match. No option on the page cites this report, so it is a listed source with no claim attached. Audit-17 finding m1 (second part) is still present for this entry."
+ },
+ {
+  "n": 35,
+  "page": "economy-options.html",
+  "page_quote": "Resolution Foundation, Home economics (2026) and its press release",
+  "source_url": "https://www.resolutionfoundation.org/press-releases/broken-housing-taxes-mean-londoners-are-under-paying-by-3-1-billion-with-the-rest-of-england-over-paying-in-return/",
+  "source_http_status": 200,
+  "source_quote": "The report Home Economics notes that the UK raises more tax revenue from property than most other advanced economies",
+  "verdict": "Minor",
+  "note": "Label and link: this entry and the last entry, 'Resolution Foundation, Broken housing taxes (press release)', link to the same press release. The Home economics report itself (https://www.resolutionfoundation.org/app/uploads/2026/09/home-economics.pdf, HTTP 200) is not linked. Audit 17 said the 'Broken housing taxes' entry was unused; it is now the press release behind two options, so that part is fixed."
+ },
+ {
+  "n": 36,
+  "page": "economy-options.html",
+  "page_quote": "Unpolitical is an independent guide built only from official UK statistics.",
+  "source_url": "https://unpoliticalaf.vercel.app/economy-options.html",
+  "source_http_status": 200,
+  "source_quote": "Resolution Foundation, The growth mindset (2024) … CBI, Potential impact of childcare reform (draft) … IFS, What do you need to know about the triple lock? … ENA and BEAMA, electricity network investment plan (October 2026), as reported by edie",
+  "verdict": "Minor",
+  "note": "The footer sentence is contradicted on this page by its own source list: think tanks, a business lobby draft and an industry plan reported by a trade site. Audit-17 impartiality finding 3 (sourcing) is still present. The live methods page still says 'Official sources only' (https://unpoliticalaf.vercel.app/methods.html, HTTP 200)."
+ },
+ {
+  "n": 37,
+  "page": "economy-options.html",
+  "page_quote": "Open Government Licence v3.0",
+  "source_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+  "source_http_status": 200,
+  "source_quote": "Open Government Licence for public sector information",
+  "verdict": "Supported",
+  "note": "Footer link resolves."
+ },
+ {
+  "n": 38,
+  "page": "leaving-uk.html",
+  "page_quote": "Yes, a large number of people leave the UK each year, and the official estimate has risen since 2022.",
+  "source_url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/internationalmigration/bulletins/longterminternationalmigrationprovisional/yearendingdecember2025",
+  "source_http_status": 200,
+  "source_quote": "Emigration has been increasing since 2022 but was down by 38,000 from the updated YE December 2024 estimate of 680,000",
+  "verdict": "Supported",
+  "note": "Supporting passage is identical in the live publisher page and the retained copy under data/fetched/explain/. Still true on the 26 November 2026 release: 'Long-term emigration has been increasing since 2022' (508,000 in YE December 2022, 672,000 in YE December 2025)."
+ },
+ {
+  "n": 39,
+  "page": "leaving-uk.html",
+  "page_quote": "About 642,000 people left the UK to live abroad for at least 12 months in the year ending December 2025, according to provisional ONS estimates.",
+  "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/internationalmigration/datasets/longterminternationalimmigrationemigrationandnetmigrationflowsprovisional/yearendingjune2026/nov2026publicationspreadsheetfinal.xlsx",
+  "source_http_status": 200,
+  "source_quote": "YE Dec 25 | May 26 | Initial estimate (no travel data) | 813000 | 110000 | 76000 | 627000 | 642000 | 246000 | 118000 | 278000 … YE Dec 25 | Nov 26 | Revised provisional estimate (6 months travel data) | 839000 | 110000 | 92000 | 636000 | 672000 | 246000 | 130000 | 295000",
+  "verdict": "Material",
+  "note": "ONS published 'Long-term international migration, provisional: year ending June 2026' on 26 November 2026, 15 days after the site was frozen. Overtaken: the ONS's current estimate for the year ending December 2025 is 672,000, revised up by 30,000 (workbook Table 5, columns Emigration: All, British, EU+, Non-EU+; Table 1 agrees). 642,000 was correct when written and matches the 21 May 2026 bulletin word for word, but the sentence is in the present tense with no release date, so it is now wrong. Not an error at freeze time."
+ },
+ {
+  "n": 40,
+  "page": "leaving-uk.html",
+  "page_quote": "That was 38,000 fewer than the year before.",
+  "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/internationalmigration/datasets/longterminternationalimmigrationemigrationandnetmigrationflowsprovisional/yearendingjune2026/nov2026publicationspreadsheetfinal.xlsx",
+  "source_http_status": 200,
+  "source_quote": "Emigration | YE Dec 24 | 680000 | 257000 | 155000 | 269000 … Emigration | YE Dec 25 P R | 672000 | 246000 | 130000 | 295000",
+  "verdict": "Material",
+  "note": "ONS published 'Long-term international migration, provisional: year ending June 2026' on 26 November 2026, 15 days after the site was frozen. Overtaken: 680,000 to 672,000 is a fall of 8,000, not 38,000 (workbook Table 1, columns All Nationalities, British, EU+, Non-EU+). The direction (a fall) still holds; the size does not."
+ },
+ {
+  "n": 41,
+  "page": "leaving-uk.html",
+  "page_quote": "In the year ending December 2025, 642,000 people left the UK for 12 months or more. That is 38,000 fewer than the year before, after an increase since 2022.",
+  "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/internationalmigration/datasets/longterminternationalimmigrationemigrationandnetmigrationflowsprovisional/yearendingjune2026/nov2026publicationspreadsheetfinal.xlsx",
+  "source_http_status": 200,
+  "source_quote": "Emigration | YE Dec 22 | 508000 | 247000 | 151000 | 110000 … Emigration | YE Dec 24 | 680000 | 257000 | 155000 | 269000 … Emigration | YE Dec 25 P R | 672000 | 246000 | 130000 | 295000",
+  "verdict": "Material",
+  "note": "ONS published 'Long-term international migration, provisional: year ending June 2026' on 26 November 2026, 15 days after the site was frozen. Same overtaken figures as the two rows above, repeated in 'The short answer': now 672,000 and 8,000 fewer. 'After an increase since 2022' still holds."
+ },
+ {
+  "n": 42,
+  "page": "leaving-uk.html",
+  "page_quote": "Of these, 246,000 were British nationals, down from 257,000.",
+  "source_url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/internationalmigration/bulletins/longterminternationalmigrationprovisional/yearendingdecember2025",
+  "source_http_status": 200,
+  "source_quote": "In YE December 2025, 246,000 British nationals left the UK, a slight decline of 4% from the updated YE December 2024 estimates of 257,000.",
+  "verdict": "Supported",
+  "note": "Supporting passage is identical in the live publisher page and the retained copy under data/fetched/explain/. Unchanged in the 26 November 2026 workbook (British 246,000 and 257,000); the ONS did not revise British figures in that release."
+ },
+ {
+  "n": 43,
+  "page": "leaving-uk.html",
+  "page_quote": "ONS changed how it measures British nationals in 2025, so this cannot be compared with figures from before June 2021.",
+  "source_url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/internationalmigration/articles/ukemigrationexplainedwhatweknowaboutbritsmovingabroad/2026-05-21",
+  "source_http_status": 200,
+  "source_quote": "In November 2025 we published our first early (provisional) estimates for migration in the years ending March and June 2025, using a new and improved method. … The significant change in our methods means we cannot compare our improved estimates with those from before June 2021.",
+  "verdict": "Supported",
+  "note": "Supporting passage is identical in the live publisher page and the retained copy under data/fetched/explain/."
+ },
+ {
+  "n": 44,
+  "page": "leaving-uk.html",
+  "page_quote": "More British nationals left than arrived, by around 136,000 in 2025.",
+  "source_url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/internationalmigration/articles/ukemigrationexplainedwhatweknowaboutbritsmovingabroad/2026-05-21",
+  "source_http_status": 200,
+  "source_quote": "Around 136,000 more Brits left than arrived in 2025.",
+  "verdict": "Supported",
+  "note": "Supporting passage is identical in the live publisher page and the retained copy under data/fetched/explain/. Unchanged in the 26 November 2026 workbook (British net migration, YE Dec 25: -136,000)."
+ },
+ {
+  "n": 45,
+  "page": "leaving-uk.html",
+  "page_quote": "HMRC figures for non-domiciled taxpayers show fewer people leaving that group in the 2024 to 2025 tax year than the year before.",
+  "source_url": "https://www.gov.uk/government/statistics/statistics-on-non-domiciled-taxpayers-in-the-uk/statistical-commentary-on-non-domiciled-taxpayers-in-the-uk",
+  "source_http_status": 200,
+  "source_quote": "Fewer taxpayers flowed out of the non-domiciled taxpayer population than in the previous year (around 9,000 compared with 11,200), while the number of newly arrived non-domiciled taxpayers also fell (around 8,600 compared with 10,000).",
+  "verdict": "Supported",
+  "note": "Supporting passage is identical in the live publisher page and the retained copy under data/fetched/explain/. Live page and retained copy have identical text. Audit-17 impartiality finding L2 (the short answer does not say these figures predate the April 2025 change) is unchanged; that is a framing point, not a factual error."
+ },
+ {
+  "n": 46,
+  "page": "leaving-uk.html",
+  "page_quote": "Income Tax paid by that group rose.",
+  "source_url": "https://www.gov.uk/government/statistics/statistics-on-non-domiciled-taxpayers-in-the-uk/statistical-commentary-on-non-domiciled-taxpayers-in-the-uk",
+  "source_http_status": 200,
+  "source_quote": "In the tax year ending 2025, the total UK Income Tax, CGT and NICs liabilities by all non-domiciled taxpayers were £9.7 billion, as shown in Figure 2. … This increase reflects higher Income Tax liabilities (up around 8% to their highest level in the series), together with increases in CGT liabilities (up around 25%) and NICs (up around 3%).",
+  "verdict": "Supported",
+  "note": "Direction is right for non-domiciled taxpayers on their own: HMRC section 4 says their Income Tax liabilities were up around 8%. Audit-17 finding m11 said the sentence rested on a combined non-domiciled and deemed domiciled figure; the wording is unchanged, but the claim is true for the group it names."
+ },
+ {
+  "n": 47,
+  "page": "leaving-uk.html",
+  "page_quote": "Long-term emigration from the UK, year ending December 2025 (provisional, rounded)",
+  "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/internationalmigration/datasets/longterminternationalimmigrationemigrationandnetmigrationflowsprovisional/yearendingjune2026/nov2026publicationspreadsheetfinal.xlsx",
+  "source_http_status": 200,
+  "source_quote": "YE Dec 25 | Nov 26 | Revised provisional estimate (6 months travel data) | 839000 | 110000 | 92000 | 636000 | 672000 | 246000 | 130000 | 295000",
+  "verdict": "Material",
+  "note": "ONS published 'Long-term international migration, provisional: year ending June 2026' on 26 November 2026, 15 days after the site was frozen. Table under this caption shows All nationalities 642,000, Non-EU+ 278,000, EU+ 118,000, British 246,000. Three of the four cells are overtaken: the ONS now gives 672,000, 295,000 and 130,000; British 246,000 is unchanged. The page's values match the 21 May 2026 bulletin and sum correctly (278 + 118 + 246 = 642). The downloadable CSV behind the table will carry the same old values."
+ },
+ {
+  "n": 48,
+  "page": "leaving-uk.html",
+  "page_quote": "How many people left the UK in the latest year?",
+  "source_url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/internationalmigration/bulletins/longterminternationalmigrationprovisional/latest",
+  "source_http_status": 200,
+  "source_quote": "The provisional estimate for total long-term emigration in the most recent period is 661,000. Long-term emigration has been increasing since 2022 but was broadly stable with our updated YE June 2025 estimate of 689,000.",
+  "verdict": "Minor",
+  "note": "ONS published 'Long-term international migration, provisional: year ending June 2026' on 26 November 2026, 15 days after the site was frozen. Label out of date: the latest ONS period is now the year ending June 2026 (661,000). The cited bulletin now carries the banner 'This is not the latest release'. The page's caveat under the quote ('may since have been revised') covers the quote but not the word 'latest'."
+ },
+ {
+  "n": 49,
+  "page": "leaving-uk.html",
+  "page_quote": "The provisional estimate for total long-term emigration in the most recent period is 642,000.",
+  "source_url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/internationalmigration/bulletins/longterminternationalmigrationprovisional/yearendingdecember2025",
+  "source_http_status": 200,
+  "source_quote": "The provisional estimate for total long-term emigration in the most recent period is 642,000. Emigration has been increasing since 2022 but was down by 38,000 from the updated YE December 2024 estimate of 680,000; which was mainly because of a slower increase in non-EU+ emigration and larger decrease in EU+ emigration in the last 12 months.",
+  "verdict": "Supported",
+  "note": "Supporting passage is identical in the live publisher page and the retained copy under data/fetched/explain/. Quotation is word for word and the bulletin's release date is 21 May 2026 as the page says. The only differences between live page and retained copy are the new 'This is not the latest release' banner and chart embed ids. The figures inside the quote have since been revised (see the Material rows); the page's note under the quote says they may be."
+ },
+ {
+  "n": 50,
+  "page": "leaving-uk.html",
+  "page_quote": "In YE December 2025, 278,000 non-EU+ nationals left the UK; just over half of these originally arrived with study-related visas.",
+  "source_url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/internationalmigration/bulletins/longterminternationalmigrationprovisional/yearendingdecember2025",
+  "source_http_status": 200,
+  "source_quote": "In YE December 2025, 278,000 non-EU+ nationals left the UK; just over half of these originally arrived with study-related visas. … Emigration of EU+ nationals declined in YE December 2025 to 118,000, down by 24% from the updated YE December 2024 estimates of 155,000. … In YE December 2025, 246,000 British nationals left the UK, a slight decline of 4% from the updated YE December 2024 estimates of 257,000.",
+  "verdict": "Supported",
+  "note": "Supporting passage is identical in the live publisher page and the retained copy under data/fetched/explain/. All three parts of the quotation are word for word. Since revised by the ONS: non-EU+ 295,000, EU+ 130,000 (a 16% fall from 155,000, not 24%); British unchanged. The page's note under the quote says figures may have been revised."
+ },
+ {
+  "n": 51,
+  "page": "leaving-uk.html",
+  "page_quote": "As ONS defines them, EU+ is all current EU countries plus Norway, Iceland, Liechtenstein and Switzerland. Non-EU+ is every other country. British nationals are counted separately.",
+  "source_url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/internationalmigration/bulletins/longterminternationalmigrationprovisional/yearendingdecember2025",
+  "source_http_status": 200,
+  "source_quote": "British nationals are not included in these numbers at any point. EU+ is all current EU countries, plus Norway, Iceland, Liechtenstein, and Switzerland.",
+  "verdict": "Supported",
+  "note": "Supporting passage is identical in the live publisher page and the retained copy under data/fetched/explain/."
+ },
+ {
+  "n": 52,
+  "page": "leaving-uk.html",
+  "page_quote": "This is when a person has left the UK to live in another country for a period of at least 12 months.",
+  "source_url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/internationalmigration/bulletins/longterminternationalmigrationprovisional/yearendingdecember2025",
+  "source_http_status": 200,
+  "source_quote": "When we refer to emigration, we are referring to long-term emigration from the UK. This is when a person has left the UK to live in another country for a period of at least 12 months.",
+  "verdict": "Supported",
+  "note": "Supporting passage is identical in the live publisher page and the retained copy under data/fetched/explain/. Word for word. Also supports the page's own gloss that 'long-term' means 12 months or more."
+ },
+ {
+  "n": 53,
+  "page": "leaving-uk.html",
+  "page_quote": "Short trips, including holidays, do not count, even though they are many millions a year.",
+  "source_url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/internationalmigration/articles/ukemigrationexplainedwhatweknowaboutbritsmovingabroad/2026-05-21",
+  "source_http_status": 200,
+  "source_quote": "millions regularly travel internationally for holidays and other short-term trips which do not count as emigration",
+  "verdict": "Supported",
+  "note": "Supporting passage is identical in the live publisher page and the retained copy under data/fetched/explain/. The ONS says 'millions' of people; the page says 'many millions a year' of trips. Close enough."
+ },
+ {
+  "n": 54,
+  "page": "leaving-uk.html",
+  "page_quote": "ONS changed its method in November 2025 and revised its series back to June 2021, so older figures for British nationals are much lower and are",
+  "source_url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/internationalmigration/articles/ukemigrationexplainedwhatweknowaboutbritsmovingabroad/2026-05-21",
+  "source_http_status": 200,
+  "source_quote": "For instance, using IPS data we had previously estimated that 77,000 British nationals emigrated out of the UK in the year ending December 2024. With our new method, we have been able to revise that to 257,000, a difference of 180,000. … The significant change in our methods means we cannot compare our improved estimates with those from before June 2021.",
+  "verdict": "Supported",
+  "note": "Supporting passage is identical in the live publisher page and the retained copy under data/fetched/explain/. November 2025 is in the article: 'In November 2025 we published our first early (provisional) estimates … using a new and improved method'."
+ },
+ {
+  "n": 55,
+  "page": "leaving-uk.html",
+  "page_quote": "This does not mean 180,000 more Brits suddenly left the UK. We just now have a clearer idea of the true number that do emigrate each year.",
+  "source_url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/internationalmigration/articles/ukemigrationexplainedwhatweknowaboutbritsmovingabroad/2026-05-21",
+  "source_http_status": 200,
+  "source_quote": "This does not mean 180,000 more Brits suddenly left the UK. We just now have a clearer idea of the true number that do emigrate each year. … But it is not correct to say that our migration statistics show a recent rise in emigration of British nationals.",
+  "verdict": "Supported",
+  "note": "Supporting passage is identical in the live publisher page and the retained copy under data/fetched/explain/. All four parts of this quotation are word for word; article dated 21 May 2026 as the page says."
+ },
+ {
+  "n": 56,
+  "page": "leaving-uk.html",
+  "page_quote": "IPS means the International Passenger Survey, which ONS used before its new method. It asked travellers at ports and airports about their plans.",
+  "source_url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/internationalmigration/articles/ukemigrationexplainedwhatweknowaboutbritsmovingabroad/2026-05-21",
+  "source_http_status": 200,
+  "source_quote": "Our estimates previously relied on our International Passenger Survey (IPS) , which asked a sample of people at major air and sea ports and the Channel Tunnel to tell us about their travel plans and how long they planned to be away.",
+  "verdict": "Supported",
+  "note": "Supporting passage is identical in the live publisher page and the retained copy under data/fetched/explain/."
+ },
+ {
+  "n": 57,
+  "page": "leaving-uk.html",
+  "page_quote": "We have also seen a drop in the number of Brits immigrating to the UK (arriving to live long-term), from 140,000 in 2024 to 110,000 in 2025.",
+  "source_url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/internationalmigration/articles/ukemigrationexplainedwhatweknowaboutbritsmovingabroad/2026-05-21",
+  "source_http_status": 200,
+  "source_quote": "We have also seen a drop in the number of Brits immigrating to the UK (arriving to live long-term), from 140,000 in 2024 to 110,000 in 2025. This has widened the gap between those leaving and arriving. When more people leave than arrive, it is known as negative net migration. Around 136,000 more Brits left than arrived in 2025.",
+  "verdict": "Supported",
+  "note": "Supporting passage is identical in the live publisher page and the retained copy under data/fetched/explain/. Word for word. Unchanged in the 26 November 2026 workbook (British immigration 140,000 and 110,000; net -136,000)."
+ },
+ {
+  "n": 58,
+  "page": "leaving-uk.html",
+  "page_quote": "Among non-EU+ nationals, just over half of those who left had first come to the UK on a study visa.",
+  "source_url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/internationalmigration/bulletins/longterminternationalmigrationprovisional/yearendingdecember2025",
+  "source_http_status": 200,
+  "source_quote": "In YE December 2025, 278,000 non-EU+ nationals left the UK; just over half of these originally arrived with study-related visas.",
+  "verdict": "Supported",
+  "note": "Supporting passage is identical in the live publisher page and the retained copy under data/fetched/explain/. The 26 November 2026 release says 'around 53%' for the year ending June 2026, so the statement still holds."
+ },
+ {
+  "n": 59,
+  "page": "leaving-uk.html",
+  "page_quote": "Estimating British emigration is difficult",
+  "source_url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/internationalmigration/articles/ukemigrationexplainedwhatweknowaboutbritsmovingabroad/2026-05-21",
+  "source_http_status": 200,
+  "source_quote": "Estimating British emigration is difficult – British nationals do not require a visa to leave or enter the UK, and millions regularly travel internationally for holidays and other short-term trips which do not count as emigration.",
+  "verdict": "Supported",
+  "note": "Supporting passage is identical in the live publisher page and the retained copy under data/fetched/explain/. Word for word."
+ },
+ {
+  "n": 60,
+  "page": "leaving-uk.html",
+  "page_quote": "We do not produce estimates on how many British nationals are living abroad or where they are.",
+  "source_url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/internationalmigration/articles/ukemigrationexplainedwhatweknowaboutbritsmovingabroad/2026-05-21",
+  "source_http_status": 200,
+  "source_quote": "We do not produce estimates on how many British nationals are living abroad or where they are. … We cannot carry out high-quality surveys overseas, or access the administrative data foreign governments hold about their populations.",
+  "verdict": "Supported",
+  "note": "Supporting passage is identical in the live publisher page and the retained copy under data/fetched/explain/. Word for word. Also supports 'the ONS says it cannot carry out high-quality surveys overseas' in the next section."
+ },
+ {
+  "n": 61,
+  "page": "leaving-uk.html",
+  "page_quote": "None of the official figures on this page records why anyone left. The ONS reason is the visa a person first arrived on, which says little about why they left years later.",
+  "source_url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/internationalmigration/bulletins/longterminternationalmigrationprovisional/yearendingdecember2025",
+  "source_http_status": 200,
+  "source_quote": "Reasons for emigration are based on the initial reason why an individual arrived in the UK.",
+  "verdict": "Supported",
+  "note": "Supporting passage is identical in the live publisher page and the retained copy under data/fetched/explain/. The quoted ONS sentence is word for word on the page."
+ },
+ {
+  "n": 62,
+  "page": "leaving-uk.html",
+  "page_quote": "Non-domiciled taxpayers are people whose permanent home is outside the UK and who claim that status for tax.",
+  "source_url": "https://www.gov.uk/government/statistics/statistics-on-non-domiciled-taxpayers-in-the-uk/statistical-commentary-on-non-domiciled-taxpayers-in-the-uk",
+  "source_http_status": 200,
+  "source_quote": "To qualify as a non-domiciled taxpayer in the years covered by this publication, an individual must have had their permanent home, their ‘domicile’, outside the UK. They must also have claimed non-domiciled status in the UK for tax purposes on their UK SA tax returns.",
+  "verdict": "Supported",
+  "note": "Supporting passage is identical in the live publisher page and the retained copy under data/fetched/explain/."
+ },
+ {
+  "n": 63,
+  "page": "leaving-uk.html",
+  "page_quote": "Its figures end with the 2024 to 2025 tax year, before a new residence-based regime began on 6 April 2025.",
+  "source_url": "https://www.gov.uk/government/statistics/statistics-on-non-domiciled-taxpayers-in-the-uk/statistical-commentary-on-non-domiciled-taxpayers-in-the-uk",
+  "source_http_status": 200,
+  "source_quote": "From 6 April 2025 the remittance basis of taxation, which is based on domicile status, was replaced with a new tax regime based on residence ; this release is for tax year ending 2025 which occurred prior to these policy changes being implemented.",
+  "verdict": "Supported",
+  "note": "Supporting passage is identical in the live publisher page and the retained copy under data/fetched/explain/. The page's quotation of this passage is word for word. The commentary is marked 'Updated 30 July 2026', matching 'published July 2026'."
+ },
+ {
+  "n": 64,
+  "page": "leaving-uk.html",
+  "page_quote": "Fewer taxpayers flowed out of the non-domiciled taxpayer population than in the previous year (around 9,000 compared with 11,200), while the number of newly arrived non-domiciled taxpayers also fell (around 8,600 compared with 10,000).",
+  "source_url": "https://www.gov.uk/government/statistics/statistics-on-non-domiciled-taxpayers-in-the-uk/statistical-commentary-on-non-domiciled-taxpayers-in-the-uk",
+  "source_http_status": 200,
+  "source_quote": "Fewer taxpayers flowed out of the non-domiciled taxpayer population than in the previous year (around 9,000 compared with 11,200), while the number of newly arrived non-domiciled taxpayers also fell (around 8,600 compared with 10,000).",
+  "verdict": "Supported",
+  "note": "Supporting passage is identical in the live publisher page and the retained copy under data/fetched/explain/. Word for word. Direction (fewer) and both years match."
+ },
+ {
+  "n": 65,
+  "page": "leaving-uk.html",
+  "page_quote": "The commentary does not say how many of them left the UK.",
+  "source_url": "https://www.gov.uk/government/statistics/statistics-on-non-domiciled-taxpayers-in-the-uk/statistical-commentary-on-non-domiciled-taxpayers-in-the-uk",
+  "source_http_status": 200,
+  "source_quote": "This was offset by around 9,000 taxpayers flowing out of the non-domiciled population, compared with 11,200 in 2024, as outlined in Figure 3 (and Table 13).",
+  "verdict": "Supported",
+  "note": "An absence, checked by searching the commentary text for emigrat, left the country, departed and non-resident: no match. The quoted sentence is the commentary's only description of the outflow."
+ },
+ {
+  "n": 66,
+  "page": "leaving-uk.html",
+  "page_quote": "As in previous years, the majority of non-domiciled taxpayers in the tax year ending 2025 indicated UK residence.",
+  "source_url": "https://www.gov.uk/government/statistics/statistics-on-non-domiciled-taxpayers-in-the-uk/statistical-commentary-on-non-domiciled-taxpayers-in-the-uk",
+  "source_http_status": 200,
+  "source_quote": "As in previous years, the majority of non-domiciled taxpayers in the tax year ending 2025 indicated UK residence.",
+  "verdict": "Supported",
+  "note": "Supporting passage is identical in the live publisher page and the retained copy under data/fetched/explain/. Word for word."
+ },
+ {
+  "n": 67,
+  "page": "leaving-uk.html",
+  "page_quote": "How much Income Tax did non-domiciled taxpayers pay?",
+  "source_url": "https://www.gov.uk/government/statistics/statistics-on-non-domiciled-taxpayers-in-the-uk/statistical-commentary-on-non-domiciled-taxpayers-in-the-uk",
+  "source_http_status": 200,
+  "source_quote": "At around £9.7 billion, the Income Tax revenue from non-domiciled and deemed domiciled taxpayers is £556 million (or 6%) higher than in tax year ending 2024 and is at its highest level since tax year ending 2017.",
+  "verdict": "Minor",
+  "note": "Label: the heading asks about non-domiciled taxpayers; the answer quoted is for non-domiciled and deemed domiciled taxpayers together. The quotation itself is word for word and names both groups, and the page explains 'deemed domiciled' underneath. This is what is left of audit-17 finding m11."
+ },
+ {
+  "n": 68,
+  "page": "leaving-uk.html",
+  "page_quote": "Deemed domiciled taxpayers are former non-domiciled taxpayers who are now treated as UK domiciled for Income Tax and Capital Gains Tax.",
+  "source_url": "https://www.gov.uk/government/statistics/statistics-on-non-domiciled-taxpayers-in-the-uk/statistical-commentary-on-non-domiciled-taxpayers-in-the-uk",
+  "source_http_status": 200,
+  "source_quote": "Deemed domiciles are formerly non-domiciled taxpayers indicating on their UK SA tax returns that they are now treated as domiciled in the UK for the purposes of Income and Capital Gains Tax ( CGT ).",
+  "verdict": "Supported",
+  "note": "Supporting passage is identical in the live publisher page and the retained copy under data/fetched/explain/."
+ },
+ {
+  "n": 69,
+  "page": "leaving-uk.html",
+  "page_quote": "Figures for tax years ending 2023, 2024 and 2025 are provisional (subject to future updates).",
+  "source_url": "https://www.gov.uk/government/statistics/statistics-on-non-domiciled-taxpayers-in-the-uk/statistical-commentary-on-non-domiciled-taxpayers-in-the-uk",
+  "source_http_status": 200,
+  "source_quote": "Figures for tax years ending 2023, 2024 and 2025 are provisional (subject to future updates).",
+  "verdict": "Supported",
+  "note": "Supporting passage is identical in the live publisher page and the retained copy under data/fetched/explain/. Word for word."
+ },
+ {
+  "n": 70,
+  "page": "leaving-uk.html",
+  "page_quote": "The official sources on this page do not measure living standards.",
+  "source_url": "https://www.gov.uk/government/statistics/statistics-on-non-domiciled-taxpayers-in-the-uk/statistical-commentary-on-non-domiciled-taxpayers-in-the-uk",
+  "source_http_status": 200,
+  "source_quote": "This publication is the annual update of statistics on individuals who were non-domiciled or deemed domiciled for tax purposes.",
+  "verdict": "Supported",
+  "note": "An absence, checked by searching all three cited publications (ONS bulletin, ONS article, HMRC commentary) for 'living standards': no match in any. The quoted sentence only shows the scope of the HMRC release. The rest of the 'Living standards' section is internal links and statements about the site, with no outside fact to check."
+ },
+ {
+  "n": 71,
+  "page": "leaving-uk.html",
+  "page_quote": "British nationals are counted with a new method from June 2021, so earlier years cannot be compared with it.",
+  "source_url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/internationalmigration/articles/ukemigrationexplainedwhatweknowaboutbritsmovingabroad/2026-05-21",
+  "source_http_status": 200,
+  "source_quote": "The significant change in our methods means we cannot compare our improved estimates with those from before June 2021.",
+  "verdict": "Supported",
+  "note": "Supporting passage is identical in the live publisher page and the retained copy under data/fetched/explain/."
+ },
+ {
+  "n": 72,
+  "page": "leaving-uk.html",
+  "page_quote": "Figures for the latest years are provisional and may be revised.",
+  "source_url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/internationalmigration/bulletins/longterminternationalmigrationprovisional/latest",
+  "source_http_status": 200,
+  "source_quote": "We have revised long-term international migration estimates for non-EU+ and EU+ nationals for year ending (YE) March 2025 to YE December 2025.",
+  "verdict": "Supported",
+  "note": "ONS published 'Long-term international migration, provisional: year ending June 2026' on 26 November 2026, 15 days after the site was frozen. The warning is accurate, and the revision it warns of has now happened; the page's own headline numbers were not updated because the site was frozen first."
+ },
+ {
+  "n": 73,
+  "page": "leaving-uk.html",
+  "page_quote": "The HMRC figures count changes in tax status, not departures from the UK.",
+  "source_url": "https://www.gov.uk/government/statistics/statistics-on-non-domiciled-taxpayers-in-the-uk/statistical-commentary-on-non-domiciled-taxpayers-in-the-uk",
+  "source_http_status": 200,
+  "source_quote": "They must also have claimed non-domiciled status in the UK for tax purposes on their UK SA tax returns.",
+  "verdict": "Supported",
+  "note": "Follows from HMRC's definition of the population (people claiming the status on Self Assessment returns); the commentary gives no count of departures."
+ },
+ {
+  "n": 74,
+  "page": "leaving-uk.html",
+  "page_quote": "On this page: 8 sections",
+  "source_url": "https://unpoliticalaf.vercel.app/leaving-uk.html",
+  "source_http_status": 200,
+  "source_quote": "The short answer How many people leave the UK? British nationals: has the figure risen? Who leaves, and where do they go? Why do people leave? What the figures can and cannot show High earners and non-domiciled taxpayers Living standards What to keep in mind",
+  "verdict": "Supported",
+  "note": "Count checked against the page itself: eight h2 sections."
+ },
+ {
+  "n": 75,
+  "page": "leaving-uk.html",
+  "page_quote": "Open Government Licence v3.0",
+  "source_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+  "source_http_status": 200,
+  "source_quote": "Open Government Licence for public sector information",
+  "verdict": "Supported",
+  "note": "Footer link resolves."
+ },
+ {
+  "n": 76,
+  "page": "leaving-uk.html",
+  "page_quote": "Reasons for emigration are based on the initial reason why an individual arrived in the UK.",
+  "source_url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/internationalmigration/bulletins/longterminternationalmigrationprovisional/yearendingdecember2025",
+  "source_http_status": 200,
+  "source_quote": "Reasons for emigration are based on the initial reason why an individual arrived in the UK.",
+  "verdict": "Supported",
+  "note": "Supporting passage is identical in the live publisher page and the retained copy under data/fetched/explain/. Word for word. The page's gloss (the recorded reason is the route of arrival, not a reason for leaving) follows from it."
+ },
+ {
+  "n": 77,
+  "page": "leaving-uk.html",
+  "page_quote": "From 6 April 2025 the remittance basis of taxation, which is based on domicile status, was replaced with a new tax regime based on residence",
+  "source_url": "https://www.gov.uk/government/statistics/statistics-on-non-domiciled-taxpayers-in-the-uk/statistical-commentary-on-non-domiciled-taxpayers-in-the-uk",
+  "source_http_status": 200,
+  "source_quote": "From 6 April 2025 the remittance basis of taxation, which is based on domicile status, was replaced with a new tax regime based on residence",
+  "verdict": "Supported",
+  "note": "Supporting passage is identical in the live publisher page and the retained copy under data/fetched/explain/. Word for word, as is the second half of the quotation ('this release is for tax year ending 2025 which occurred prior to these policy changes being implemented')."
+ }
+]
